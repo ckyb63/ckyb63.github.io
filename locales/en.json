@@ -27,7 +27,7 @@
   "hero": {
     "index": {
       "title": "Max Chen",
-      "subtitle": "Aspiring Robotics Engineer"
+      "subtitle": "Robotics Engineer | Graduate Researcher"
     },
     "experience": {
       "title": "Professional Experience",
@@ -54,10 +54,12 @@
       "title": "About Me",
       "subtitle": "Passion for Innovation & Excellence",
       "overviewTitle": "Professional Overview",
-      "para1": "Results driven Robotics Engineer with proven expertise spanning AI, embedded systems, and hardware design.",
-      "para2": "Specialized in computer vision, machine learning, and full-stack robotics development from PCB design to edge AI deployment. Unique background combining cutting-edge robotics research with audio engineering demonstrating versatility across interdisciplinary domains.",
+      "para1": "Robotics Engineer and Graduate Researcher pursuing a Master of Science in Engineering Technology at Purdue University, with proven expertise spanning AI, embedded systems, and hardware design.",
+      "para2": "Specialized in computer vision, machine learning, and full-stack robotics development from PCB design to edge AI deployment. Currently conducting research under Professor Noori, with a unique background combining robotics research and audio engineering across interdisciplinary domains.",
       "university": "Purdue University",
       "location": "West Lafayette, IN",
+      "mastersDegree": "Master of Science in Engineering Technology",
+      "raLabel": "Research Assistant, Prof. Noori",
       "degree": "Bachelor of Science in Robotics Engineering Technology",
       "minor": "Minor in Electrical Engineering Technology",
       "graduation": "Aug 2021 – May 2025",
@@ -92,7 +94,7 @@
       "statPubs": "Publications",
       "statTeaching": "Teaching Role",
       "cardExperienceTitle": "Experience",
-      "cardExperienceDesc": "Currently serving as an Audio Engineering Research Assistant at Purdue SEAT Lab. Recent experience includes Military Service with the Republic of China Air Force, Engineering Intern at Purdue Applied Research Institute, and Robotics Research Assistant at HIRoLab where I contributed to educational robotics and prosthetics research.",
+      "cardExperienceDesc": "Currently serving as a Graduate Research Assistant under Professor Noori at Purdue University, while pursuing an MS in Engineering Technology. Prior experience includes Audio Engineering Research at SEAT Lab, Military Service with the Republic of China Air Force, Engineering Intern at Purdue Applied Research Institute, and Robotics Research Assistant at HIRoLab.",
       "viewDetailedExperience": "View Detailed Experience",
       "cardProjectsTitle": "Projects",
       "cardProjectsDesc": "Led development of AI-powered PPE detection system, manufactured 100+ educational robotics kits, and created custom hardware/software for research applications.",
@@ -409,6 +411,9 @@
     }
   },
   "footer": {
-    "title": "© 2026 Max Chen"
+    "title": "© 2026 Max Chen",
+    "navTitle": "Navigation",
+    "connectTitle": "Connect",
+    "resumeCV": "Resume & CV"
   }
 }

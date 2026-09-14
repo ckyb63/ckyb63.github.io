@@ -1,8 +1,8 @@
 /* Source: index-page-specific.css */
         /* Hero Section */
         .hero-section {
-            height: 72vh;
-            min-height: 520px;
+            height: 60vh;
+            min-height: 420px;
             position: relative;
             display: flex;
             align-items: center;

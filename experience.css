@@ -2,8 +2,8 @@
 
         /* Hero Section */
         .hero-section {
-            height: 72vh;
-            min-height: 520px;
+            height: 42vh;
+            min-height: 280px;
             position: relative;
             display: flex;
             align-items: center;
@@ -33,7 +33,7 @@
         }
 
         .hero-content h1 {
-            font-size: clamp(3rem, 8vw, 6rem);
+            font-size: clamp(2rem, 5vw, 3.5rem);
             font-weight: 900;
             margin-bottom: 1rem;
             background: linear-gradient(135deg, #ffffff 0%, #60a5fa 100%);
@@ -44,7 +44,7 @@
         }
 
         .hero-content p {
-            font-size: clamp(1.2rem, 2vw, 1.8rem);
+            font-size: clamp(0.9rem, 1.5vw, 1.2rem);
             color: rgba(255, 255, 255, 0.7);
             margin-bottom: 2rem;
         }
@@ -1113,8 +1113,8 @@
 
         @media (max-width: 640px) {
             .hero-section {
-                height: 62vh;
-                min-height: 420px;
+                height: 38vh;
+                min-height: 220px;
             }
         }
 
@@ -1864,8 +1864,8 @@
 
         @media (max-width: 520px) {
             .hero-section {
-                min-height: 360px !important;
-                height: min(58vh, 460px) !important;
+                min-height: 200px !important;
+                height: 36vh !important;
             }
 
             .experience-card-compact .exp-tags {
