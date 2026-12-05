@@ -7,6 +7,13 @@ function getI18nText(key, fallback) {
     return (typeof window.__i18nGet === 'function' && window.__i18nGet(key)) || fallback;
 }
 
+// Copyright range in the footer: first publish year through the current year
+document.querySelectorAll('.copyright-years').forEach(function (el) {
+    const start = parseInt(el.dataset.startYear, 10);
+    const current = new Date().getFullYear();
+    el.textContent = current > start ? start + '–' + current : String(start);
+});
+
 function hasActiveOverlay() {
     return Boolean(document.querySelector('.modal.active, #projectDetailModal.active, #experienceDetailModal.active, #imageModal.active'));
 }
