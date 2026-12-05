@@ -6,12 +6,9 @@
   const localeCache = {};
   let currentMessages = null;
 
-  function getBasePath() {
-    const path = window.location.pathname;
-    const lastSlash = path.lastIndexOf('/');
-    const base = lastSlash === -1 ? '/' : path.substring(0, lastSlash + 1);
-    return base;
-  }
+  // Resolve locales next to this script rather than the page URL, so the 404 page
+  // (served at arbitrary nested paths on GitHub Pages) still finds them.
+  const SCRIPT_URL = (document.currentScript && document.currentScript.src) || window.location.href;
 
   function getStoredLang() {
     try {
@@ -57,6 +54,66 @@
     return current;
   }
 
+  // English lives in the HTML itself. Remember it before translating so that switching
+  // back restores the exact markup (icons, <strong> labels) instead of plain text from en.json.
+  const originalHTML = new Map();
+  const originalAttrs = new Map();
+  let originalMetaDesc = null;
+  let originalsSaved = false;
+
+  function parseAttrSpec(el) {
+    // Supports multiple attributes: aria-label:nav.home,title:nav.home
+    const attrSpec = el.getAttribute('data-i18n-attr') || '';
+    return attrSpec.split(',').map(function (p) { return p.trim(); }).filter(Boolean).map(function (pair) {
+      return pair.split(':').map(function (p) { return p.trim(); });
+    }).filter(function (pair) { return pair[0] && pair[1]; });
+  }
+
+  function saveOriginals() {
+    if (originalsSaved) return;
+    originalsSaved = true;
+    document.querySelectorAll('[data-i18n]').forEach(function (el) {
+      originalHTML.set(el, el.innerHTML);
+    });
+    document.querySelectorAll('[data-i18n-attr]').forEach(function (el) {
+      const attrs = {};
+      parseAttrSpec(el).forEach(function (pair) {
+        attrs[pair[0]] = el.getAttribute(pair[0]);
+      });
+      originalAttrs.set(el, attrs);
+    });
+    const metaDesc = document.querySelector('meta[name="description"]');
+    originalMetaDesc = metaDesc ? metaDesc.getAttribute('content') : null;
+  }
+
+  function restoreOriginals() {
+    currentMessages = null;
+    document.documentElement.lang = DEFAULT_LANG;
+    originalHTML.forEach(function (html, el) {
+      el.innerHTML = html;
+    });
+    originalAttrs.forEach(function (attrs, el) {
+      Object.keys(attrs).forEach(function (attr) {
+        if (attrs[attr] === null) {
+          el.removeAttribute(attr);
+        } else {
+          el.setAttribute(attr, attrs[attr]);
+        }
+      });
+    });
+    const metaDesc = document.querySelector('meta[name="description"]');
+    if (metaDesc && originalMetaDesc !== null) {
+      metaDesc.setAttribute('content', originalMetaDesc);
+    }
+    finishLanguageChange(DEFAULT_LANG);
+  }
+
+  function finishLanguageChange(lang) {
+    updateLangSwitcherUI(lang);
+    updateDownloadLinks(lang);
+    document.documentElement.classList.remove('i18n-pending');
+  }
+
   function applyTranslations(lang, messages) {
     if (!messages) return;
     currentMessages = messages;
@@ -95,24 +152,15 @@
 
     // Attributes
     document.querySelectorAll('[data-i18n-attr]').forEach(function (el) {
-      const attrSpec = el.getAttribute('data-i18n-attr');
-      if (!attrSpec) return;
-
-      // Support multiple attributes: aria-label:nav.home,title:nav.home
-      const parts = attrSpec.split(',').map(function (p) { return p.trim(); }).filter(Boolean);
-      parts.forEach(function (pair) {
-        const [attr, key] = pair.split(':').map(function (p) { return p.trim(); });
-        if (!attr || !key) return;
-        const val = getNested(messages, key);
+      parseAttrSpec(el).forEach(function (pair) {
+        const val = getNested(messages, pair[1]);
         if (typeof val === 'string') {
-          el.setAttribute(attr, val);
+          el.setAttribute(pair[0], val);
         }
       });
     });
 
-    updateLangSwitcherUI(lang);
-    updateDownloadLinks(lang);
-    document.documentElement.classList.remove('i18n-pending');
+    finishLanguageChange(lang);
   }
 
   var DRIVE_DOWNLOAD_BASE = 'https://drive.google.com/uc?export=download&id=';
@@ -144,8 +192,7 @@
     if (localeCache[lang]) {
       return Promise.resolve(localeCache[lang]);
     }
-    const base = getBasePath();
-    const url = base + 'locales/' + lang + '.json';
+    const url = new URL('locales/' + lang + '.json', SCRIPT_URL).href;
     return fetch(url, { cache: 'no-cache' })
       .then(function (res) {
         if (!res.ok) {
@@ -164,25 +211,19 @@
       lang = DEFAULT_LANG;
     }
     storeLang(lang);
-    document.documentElement.lang = lang;
+    saveOriginals();
 
+    if (lang === DEFAULT_LANG) {
+      restoreOriginals();
+      return Promise.resolve();
+    }
+
+    document.documentElement.lang = lang;
     return loadLocale(lang)
       .then(function (messages) {
         applyTranslations(lang, messages);
       })
-      .catch(function (err) {
-        if (lang !== DEFAULT_LANG) {
-          return loadLocale(DEFAULT_LANG)
-            .then(function (messages) {
-              applyTranslations(DEFAULT_LANG, messages);
-            })
-            .catch(function () {
-              document.documentElement.classList.remove('i18n-pending');
-            });
-        } else {
-          document.documentElement.classList.remove('i18n-pending');
-        }
-      });
+      .catch(restoreOriginals);
   }
 
   function initLangSwitcher() {

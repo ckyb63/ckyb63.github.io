@@ -17,7 +17,7 @@
     "goHome": "前往首頁",
     "backToTop": "回到頂端",
     "toggleToc": "開啟/關閉目錄",
-    "expandDetails": "展開更多詳情",
+    "expandDetails": "查看詳情",
     "collapseDetails": "收合詳情",
     "contact": "聯絡",
     "linkedin": "LinkedIn",
@@ -45,7 +45,7 @@
       "about": "關於",
       "skills": "技能",
       "experience": "經歷",
-      "projects": "作品集",
+      "projects": "專案",
       "contact": "聯絡"
     }
   },
@@ -59,6 +59,8 @@
       "university": "普渡大學",
       "location": "印第安納州，西拉法葉",
       "degree": "機器人工程技學士",
+      "mastersDegree": "工程技術碩士",
+      "raLabel": "研究助理，Noori 教授",
       "minor": "電機工程輔修 (EET)",
       "graduation": "2021年8月 – 2025年5月",
       "deansList": "院長嘉獎名單(Dean’s List) 和學期榮譽(Semester Honors) 2022-2025"
@@ -76,12 +78,12 @@
     "skills": {
       "title": "技術能力",
       "subtitle": "常用技術與工具",
-      "categoryProgramming": "程式語言",
-      "categoryCAD": "電腦繪圖軟體",
+      "categoryProgramming": "程式設計",
+      "categoryCAD": "CAD 與設計",
       "categoryRoboticsAI": "機器人與人工智慧",
-      "categoryDigitalFab": "數位製造",
+      "categoryDigitalFab": "製造",
       "categoryEmbedded": "嵌入式系統",
-      "categoryInstrumentationSystems": "儀器與系統整合技術",
+      "categoryInstrumentationSystems": "儀器量測",
       "categoryLanguages": "語言"
     },
     "overview": {
@@ -133,6 +135,7 @@
       "timelineTitle": "職涯里程碑",
       "timelineSubtitle": "點擊卡片可展開詳細內容",
       "earlierToggle": "查看國高中經歷與學歷",
+      "tocEarlier": "早期經歷",
       "earlierToggleHide": "隱藏國高中經歷與學歷",
       "earlierToggleSmall": "國高中成就、跨國教育、早期機器人",
       "technicalExpertiseTitle": "累積的技術專長",
@@ -141,7 +144,7 @@
       "tocTimeline": "職涯里程碑",
       "tocTechnicalExpertise": "技術專長",
       "viewPublication": "查看期刊發表",
-      "viewPublicationExtended": "查看期刊發表 - 延伸摘要",
+      "viewPublicationExtended": "查看期刊發表",
       "year2025": "2025",
       "year2024Present": "2024 - 至今",
       "year2022_2023": "2022 - 2023",
@@ -293,7 +296,7 @@
       "ppeFeature3": "PySide6 使用者介面",
       "ppeFeature4": "NVIDIA Jetson Orin Nano",
       "viewProjectWebsite": "查看專案網站",
-      "showMoreDetails": "顯示更多詳情",
+      "showMoreDetails": "查看詳情",
       "hideDetails": "隱藏詳情",
       "keyFeatures": "主要特色",
       "modalOverview": "概述",
@@ -304,10 +307,10 @@
       "ppeRole": "電腦視覺與系統整合主要貢獻者",
       "ppeScope": "YOLO 模型訓練、邊緣部署、硬體整合、GUI 開發",
       "ppeOutcome": "完成端到端 PPE 偵測與自動發放系統，能即時辨識並補給缺失裝備",
-      "ppeKf1": "運用 AI 攝影機技術偵測個人防護裝備配戴狀況的智慧販賣機系統",
+      "ppeKf1": "透過 AI 攝影機與自訂訓練的 YOLO 模型即時偵測個人防護裝備",
       "ppeKf2": "自動向工作人員發放缺少的個人防護裝備",
-      "ppeKf3": "使用客製化 YOLO 目標偵測演算法和自訂訓練模型進行即時個人防護裝備偵測",
-      "ppeKf4": "以 PySide6 與 NVIDIA Jetson Orin Nano 建置使用者友善的圖形使用者介面 (GUI)，進行邊緣人工智慧運算",
+      "ppeKf3": "部署於 NVIDIA Jetson Orin Nano 邊緣運算裝置，並以 PySide6 建置圖形介面",
+      "ppeKf4": "整合硬體與網路，實現端到端的系統運作",
       "technicalImplementation": "技術實作",
       "ppeTechStack": "Python、PySide6、OpenCV、YOLO、Nvidia Jetson Orin Nano。專案網站：",
 
@@ -356,7 +359,7 @@
       "waferRole": "系統整合與自動化實習工程師",
       "waferScope": "探針台組裝、線性滑軌控制設計、GUI 輔助自動量測",
       "waferOutcome": "交付可運作的晶圓測試平台，提升量測重複性並縮短流程時間",
-      "rdWaferAchieve": "技術成就：",
+      "rdWaferAchieve": "技術成就",
       "rdWafer1": "將多種感測器整合為一致之測試系統",
       "rdWafer2": "設計線性定位滑軌的客製化控制器",
       "rdWafer3": "實作具客製化使用者介面的自動化量測流程",
@@ -367,7 +370,7 @@
       "audioScope": "Python 工具開發、DIGILENT 儀器整合、標準化測試流程設計",
       "audioOutcome": "提升阻抗量測資料收集的一致性，並降低人工操作負擔",
       "rdAudioDesc": "以 Python 腳本與流程建立，改善並自動化耳機阻抗量測的資料蒐集系統，支援可重現的研究資料蒐集。",
-      "rdAudioImprove": "技術改善：",
+      "rdAudioImprove": "技術改善",
       "rdAudio1": "開發 Python 自動化腳本與應用程式進行資料蒐集",
       "rdAudio2": "整合 DIGILENT 儀器工具",
       "rdAudio3": "建立標準化測試程序",
@@ -378,7 +381,7 @@
       "prostheticsScope": "CAD 設計、快速原型、轉接器迭代製作、測試支援",
       "prostheticsOutcome": "交付可用於生物力學測試流程的轉接器原型",
       "rdProstheticsDesc": "為健康受試者生物力學研究設計並製作小腿義肢轉接器，促進踝下義肢裝置之開發與測試。",
-      "rdProstheticsContrib": "研究貢獻：",
+      "rdProstheticsContrib": "研究貢獻",
       "rdProsthetics1": "多種義肢轉接器設計的快速原型製作與測試",
       "rdProsthetics2": "義肢轉接器元件電腦繪圖設計",
       "rdProsthetics3": "人體受試者測試程序開發",
@@ -413,6 +416,9 @@
     }
   },
   "footer": {
-    "title": "© 2026 陳冠燁"
+    "title": "© 2026 陳冠燁",
+    "navTitle": "導覽",
+    "connectTitle": "聯絡",
+    "resumeCV": "履歷與 CV"
   }
 }
