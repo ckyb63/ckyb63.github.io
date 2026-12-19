@@ -204,22 +204,11 @@
             padding: 0.5rem 1rem;
             background: var(--glass-bg);
             border: 1px solid var(--glass-border);
-            border-radius: 8px;
+            border-radius: 4px;
             font-size: 0.875rem;
             font-weight: 500;
             color: rgba(255, 255, 255, 0.9);
             transition: var(--transition-fast);
-        }
-
-        .tech-tag.primary {
-            background: rgba(37, 99, 235, 0.2);
-            border-color: var(--primary-color);
-            color: #60a5fa;
-        }
-
-        .tech-tag:hover {
-            background: rgba(37, 99, 235, 0.3);
-            border-color: var(--primary-color);
         }
 
         .project-link {
@@ -440,7 +429,7 @@
             backdrop-filter: blur(12px);
             -webkit-backdrop-filter: blur(12px);
             border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 9999px;
+            border-radius: 4px;
             font-size: 0.7rem;
             font-weight: 600;
             letter-spacing: 0.04em;
@@ -495,16 +484,10 @@
             padding: 0.35rem 0.7rem;
             font-size: 0.78rem;
             margin: 0;
-            border-radius: 9999px;
+            border-radius: 4px;
             background: rgba(255, 255, 255, 0.06);
             border: 1px solid rgba(255, 255, 255, 0.08);
             font-weight: 500;
-        }
-
-        .portfolio-tags .tech-tag.primary {
-            background: rgba(37, 99, 235, 0.18);
-            border-color: rgba(37, 99, 235, 0.35);
-            color: #93c5fd;
         }
 
         .portfolio-card-actions {
@@ -1885,14 +1868,14 @@
         .image-modal-details .modal-badge {
             display: inline-block;
             padding: 0.4rem 0.85rem;
-            background: rgba(37, 99, 235, 0.2);
-            border: 1px solid rgba(37, 99, 235, 0.4);
-            border-radius: 9999px;
+            background: rgba(255, 255, 255, 0.08);
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            border-radius: 4px;
             font-size: 0.75rem;
             font-weight: 600;
             letter-spacing: 0.04em;
             text-transform: uppercase;
-            color: #93c5fd;
+            color: rgba(255, 255, 255, 0.75);
             margin-bottom: 0.75rem;
         }
 
@@ -1937,7 +1920,7 @@
             padding: 0.35rem 0.7rem;
             background: rgba(255, 255, 255, 0.08);
             border: 1px solid rgba(255, 255, 255, 0.12);
-            border-radius: 9999px;
+            border-radius: 4px;
             font-size: 0.78rem;
             font-weight: 500;
             color: rgba(255, 255, 255, 0.9);

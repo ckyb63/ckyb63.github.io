@@ -292,7 +292,7 @@
 
         .education-badge {
             font-size: 0.8rem;
-            color: rgba(192, 132, 252, 0.95);
+            color: rgba(255, 255, 255, 0.6);
             display: inline-flex;
             align-items: center;
             gap: 0.25rem;
@@ -501,7 +501,7 @@
             padding: 0.5rem 0.875rem;
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 8px;
+            border-radius: 4px;
             font-size: 0.85rem;
             font-weight: 500;
             color: rgba(255, 255, 255, 0.9);
@@ -509,12 +509,6 @@
             display: inline-flex;
             align-items: center;
             gap: 0.4rem;
-        }
-
-        .skill-tag:hover {
-            background: rgba(37, 99, 235, 0.2);
-            border-color: var(--primary-color);
-            color: #ffffff;
         }
 
         /* Overview Section */
@@ -689,7 +683,7 @@
             padding: 0.4rem 0.85rem;
             background: var(--glass-bg);
             border: 1px solid var(--glass-border);
-            border-radius: 9999px;
+            border-radius: 4px;
             color: rgba(255, 255, 255, 0.75);
             text-decoration: none;
             font-size: 0.825rem;

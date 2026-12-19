@@ -113,32 +113,32 @@
             align-items: center;
             gap: 0.35rem;
             font-size: 0.75rem;
-            font-weight: 600;
+            font-weight: 500;
             text-transform: uppercase;
             letter-spacing: 0.04em;
-            padding: 0.25rem 0.6rem;
-            border-radius: 999px;
+            padding: 0;
+            border-radius: 0;
             width: fit-content;
         }
 
         .experience-card-compact .exp-badge.research {
-            background: rgba(37, 99, 235, 0.25);
-            color: #93c5fd;
+            background: none;
+            color: rgba(255, 255, 255, 0.55);
         }
 
         .experience-card-compact .exp-badge.teaching {
-            background: rgba(168, 85, 247, 0.25);
-            color: #c4b5fd;
+            background: none;
+            color: rgba(255, 255, 255, 0.55);
         }
 
         .experience-card-compact .exp-badge.leadership {
-            background: rgba(236, 72, 153, 0.2);
-            color: #f9a8d4;
+            background: none;
+            color: rgba(255, 255, 255, 0.55);
         }
 
         .experience-card-compact .exp-badge.education {
-            background: rgba(34, 197, 94, 0.2);
-            color: #86efac;
+            background: none;
+            color: rgba(255, 255, 255, 0.55);
         }
 
         .experience-card-compact h3 {
@@ -185,7 +185,7 @@
             font-size: 0.7rem;
             padding: 0.2rem 0.5rem;
             background: rgba(255, 255, 255, 0.08);
-            border-radius: 6px;
+            border-radius: 4px;
             color: rgba(255, 255, 255, 0.7);
         }
 
@@ -613,7 +613,7 @@
             padding: 0.35rem 0.75rem;
             background: rgba(255, 255, 255, 0.05);
             border: 1px solid rgba(255, 255, 255, 0.1);
-            border-radius: 8px;
+            border-radius: 4px;
             font-size: 0.75rem;
             font-weight: 500;
             color: rgba(255, 255, 255, 0.9);
@@ -1270,7 +1270,7 @@
 
         #skills .skill-tag {
             padding: 0.34rem 0.62rem;
-            border-radius: 999px;
+            border-radius: 4px;
             font-size: 0.78rem;
             line-height: 1.15;
             background: rgba(255, 255, 255, 0.035);
@@ -1390,7 +1390,7 @@
         }
 
         .skill-tag {
-            border-radius: 6px;
+            border-radius: 4px;
             background: rgba(255, 255, 255, 0.025);
             border-color: rgba(255, 255, 255, 0.08);
             padding: 0.42rem 0.72rem;
