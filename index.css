@@ -174,9 +174,8 @@
 
         .about-main {
             background: var(--glass-bg);
-            backdrop-filter: blur(20px);
             border: 1px solid var(--glass-border);
-            border-radius: 24px;
+            border-radius: 8px;
             padding: 2rem 2.25rem;
             transition: var(--transition);
             position: relative;
@@ -196,8 +195,6 @@
         }
 
         .about-main:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
             border-color: rgba(255, 255, 255, 0.2);
         }
 
@@ -365,10 +362,9 @@
         }
 
         .stat-card {
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.03), rgba(255, 255, 255, 0.06));
-            backdrop-filter: blur(18px);
+            background: var(--glass-bg);
             border: 1px solid rgba(255, 255, 255, 0.14);
-            border-radius: 14px;
+            border-radius: 8px;
             padding: 1rem 0.9rem;
             text-align: center;
             transition: var(--transition-fast);
@@ -390,8 +386,6 @@
         }
 
         .stat-card:hover {
-            transform: translateY(-3px);
-            box-shadow: 0 14px 32px rgba(0, 0, 0, 0.35);
             border-color: rgba(255, 255, 255, 0.22);
         }
 
@@ -424,10 +418,9 @@
         /* Skills Section */
         .skills-table {
             border: 1px solid var(--glass-border);
-            border-radius: 16px;
+            border-radius: 8px;
             overflow: hidden;
             background: var(--glass-bg);
-            backdrop-filter: blur(20px);
         }
 
         .skills-row {
@@ -476,9 +469,8 @@
 
         .skills-expertise-card {
             background: var(--glass-bg);
-            backdrop-filter: blur(20px);
             border: 1px solid var(--glass-border);
-            border-radius: 16px;
+            border-radius: 8px;
             padding: 1.5rem 1.5rem 1.25rem;
             position: relative;
             overflow: hidden;
@@ -577,7 +569,6 @@
         .skill-tag {
             padding: 0.5rem 0.875rem;
             background: rgba(255, 255, 255, 0.05);
-            backdrop-filter: blur(10px);
             border: 1px solid rgba(255, 255, 255, 0.1);
             border-radius: 8px;
             font-size: 0.85rem;
@@ -592,9 +583,7 @@
         .skill-tag:hover {
             background: rgba(37, 99, 235, 0.2);
             border-color: var(--primary-color);
-            transform: translateY(-1px);
             color: #ffffff;
-            box-shadow: 0 2px 8px rgba(37, 99, 235, 0.2);
         }
 
         .skill-tag i {
@@ -612,17 +601,14 @@
 
         .overview-stat {
             background: var(--glass-bg);
-            backdrop-filter: blur(20px);
             border: 1px solid var(--glass-border);
-            border-radius: 16px;
+            border-radius: 8px;
             padding: 1.5rem;
             text-align: center;
             transition: var(--transition);
         }
 
         .overview-stat:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
             border-color: rgba(255, 255, 255, 0.2);
         }
 
@@ -648,9 +634,8 @@
 
         .overview-card {
             background: var(--glass-bg);
-            backdrop-filter: blur(20px);
             border: 1px solid var(--glass-border);
-            border-radius: 24px;
+            border-radius: 8px;
             padding: 1.75rem;
             transition: var(--transition);
             position: relative;
@@ -670,8 +655,6 @@
         }
 
         .overview-card:hover {
-            transform: translateY(-4px);
-            box-shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
             border-color: rgba(255, 255, 255, 0.2);
         }
 
@@ -743,7 +726,7 @@
             background: var(--primary-color);
             color: white;
             text-decoration: none;
-            border-radius: 12px;
+            border-radius: 6px;
             font-weight: 600;
             font-size: 0.95rem;
             transition: var(--transition-fast);
@@ -751,8 +734,6 @@
 
         .overview-link:hover {
             background: var(--secondary-color);
-            transform: translateY(-2px);
-            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.4);
         }
 
         /* Contact Section */
@@ -819,9 +800,8 @@
 
         .contact-card {
             background: var(--glass-bg);
-            backdrop-filter: blur(20px);
             border: 1px solid var(--glass-border);
-            border-radius: 16px;
+            border-radius: 8px;
             padding: 1rem;
             transition: var(--transition);
             display: flex;
@@ -829,8 +809,6 @@
         }
 
         .contact-card:hover {
-            transform: translateY(-2px);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
             border-color: rgba(255, 255, 255, 0.2);
         }
 
@@ -938,7 +916,7 @@
             padding: 0.875rem;
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid var(--glass-border);
-            border-radius: 12px;
+            border-radius: 6px;
             text-decoration: none;
             color: rgba(255, 255, 255, 0.9);
             transition: var(--transition-fast);
@@ -1007,7 +985,7 @@
             background: var(--primary-color);
             color: white;
             border: none;
-            border-radius: 10px;
+            border-radius: 6px;
             font-weight: 600;
             font-size: 0.85rem;
             cursor: pointer;
@@ -1020,8 +998,6 @@
 
         .download-btn:hover {
             background: var(--secondary-color);
-            transform: translateY(-2px);
-            box-shadow: 0 10px 30px rgba(37, 99, 235, 0.4);
         }
 
         .download-btn.secondary {
@@ -1048,7 +1024,7 @@
             padding: 0.875rem;
             background: rgba(255, 255, 255, 0.03);
             border: 1px solid var(--glass-border);
-            border-radius: 12px;
+            border-radius: 6px;
             text-decoration: none;
             color: rgba(255, 255, 255, 0.9);
             transition: var(--transition-fast);
@@ -1079,7 +1055,7 @@
 
             .about-main {
                 padding: 1.25rem 1rem;
-                border-radius: 16px;
+                border-radius: 8px;
             }
 
             .about-body {
@@ -1140,7 +1116,7 @@
 
             .overview-card {
                 padding: 1.1rem;
-                border-radius: 16px;
+                border-radius: 8px;
             }
 
             .overview-card h3 {

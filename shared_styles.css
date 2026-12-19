@@ -282,7 +282,7 @@
                 text-decoration: none;
                 font-weight: 500;
                 font-size: 1.1rem;
-                border-radius: 12px;
+                border-radius: 6px;
                 transition: var(--transition-fast);
                 border-left: 3px solid transparent;
             }
@@ -328,8 +328,6 @@
             background: rgba(37, 99, 235, 0.2);
             border-color: rgba(37, 99, 235, 0.5);
             color: #ffffff;
-            transform: translateY(-4px);
-            box-shadow: 0 8px 30px rgba(37, 99, 235, 0.5), 0 0 0 1px rgba(37, 99, 235, 0.3);
         }
 
         /* Footer */
@@ -418,7 +416,6 @@
 
         .social-links a:hover {
             color: #60a5fa;
-            transform: translateY(-2px);
         }
 
         .social-links a[data-tooltip] {
@@ -482,9 +479,9 @@
         }
 
         .modal-content {
-            background: linear-gradient(160deg, rgba(17,24,39,0.9) 0%, rgba(17,24,39,0.7) 100%);
+            background: #111827;
             border: 1px solid rgba(255,255,255,0.08);
-            border-radius: 18px;
+            border-radius: 8px;
             width: min(1100px, 96vw);
             max-height: 92vh;
             display: flex;
@@ -536,14 +533,12 @@
             display: flex;
             align-items: center;
             justify-content: center;
-            border-radius: 10px;
+            border-radius: 6px;
         }
 
         .modal-close:hover {
             background: rgba(255,255,255,0.12);
             color: #ffffff;
-            transform: translateY(-1px);
-            box-shadow: 0 8px 20px rgba(0,0,0,0.3);
         }
 
         .modal-body {
@@ -557,7 +552,7 @@
             width: 100%;
             height: min(82vh, 820px);
             border: none;
-            border-radius: 14px;
+            border-radius: 8px;
             box-shadow: 0 18px 50px rgba(0,0,0,0.35);
             background: #0f172a;
         }
@@ -920,7 +915,7 @@
             align-items: center;
             gap: 0.45rem;
             padding: 0.55rem 0.95rem;
-            border-radius: 10px;
+            border-radius: 6px;
             background: rgba(37, 99, 235, 0.2);
             border: 1px solid rgba(96, 165, 250, 0.4);
             color: #bfdbfe !important;
@@ -936,7 +931,6 @@
             background: rgba(37, 99, 235, 0.32);
             border-color: rgba(147, 197, 253, 0.75);
             color: #ffffff !important;
-            transform: translateY(-1px);
         }
 
         .project-detail-modal-body .detail-modal-links .modal-action-link {
