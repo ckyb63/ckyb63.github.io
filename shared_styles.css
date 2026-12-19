@@ -306,8 +306,7 @@
             }
         }
 
-
-        /* Back to Top Button */
+/* Back to Top Button */
         .back-to-top {
             position: fixed;
             bottom: 2rem;
@@ -593,18 +592,6 @@
             }
         }
 
-        /* Animations */
-        .animate-on-scroll {
-            opacity: 0;
-            transform: translateY(40px);
-            transition: opacity 0.8s ease-out, transform 0.8s ease-out;
-        }
-
-        .animate-on-scroll.visible {
-            opacity: 1;
-            transform: translateY(0);
-        }
-
         /* Desktop nav centering across all pages */
         @media (min-width: 969px) {
             nav .nav-container {
@@ -664,8 +651,7 @@
                 grid-template-columns: 1fr;
             }
 
-
-            .overview-grid {
+.overview-grid {
                 grid-template-columns: 1fr;
             }
 
@@ -836,10 +822,6 @@
             .hero-content .subtitle {
                 font-size: clamp(0.98rem, 4.4vw, 1.2rem) !important;
                 margin-bottom: 1.25rem;
-            }
-
-            .scroll-indicator {
-                bottom: 1rem;
             }
 
             .section-header h2 {

@@ -29,54 +29,6 @@ function setBodyScrollLocked(locked) {
 }
 
 // ============================================================================
-// Intersection Observer for Animations
-// ============================================================================
-(function initIntersectionObserver() {
-    const observerOptions = {
-        threshold: 0.1,
-        rootMargin: '0px 0px -50px 0px'
-    };
-
-    const observer = new IntersectionObserver((entries) => {
-        entries.forEach(entry => {
-            if (entry.isIntersecting) {
-                // Support both 'visible' and 'animate-in' classes
-                entry.target.classList.add('visible', 'animate-in');
-                
-                // Animate stat numbers (for index-visual.html)
-                if (entry.target.classList.contains('stat-card') || entry.target.classList.contains('overview-stat')) {
-                    const statNumber = entry.target.querySelector('.stat-number, .overview-stat-number');
-                    if (statNumber) {
-                        const finalValue = statNumber.textContent;
-                        const isNumber = /^\d+/.test(finalValue);
-                        if (isNumber) {
-                            const num = parseInt(finalValue);
-                            const suffix = finalValue.replace(/^\d+/, '');
-                            let current = 0;
-                            const increment = num / 30;
-                            const timer = setInterval(() => {
-                                current += increment;
-                                if (current >= num) {
-                                    statNumber.textContent = finalValue;
-                                    clearInterval(timer);
-                                } else {
-                                    statNumber.textContent = Math.floor(current) + suffix;
-                                }
-                            }, 30);
-                        }
-                    }
-                }
-            }
-        });
-    }, observerOptions);
-
-    // Observe elements based on what exists on the page
-    document.querySelectorAll('.animate-on-scroll, .timeline-item-wrapper, .development-card, .section-header').forEach(el => {
-        observer.observe(el);
-    });
-})();
-
-// ============================================================================
 // Mobile Menu Toggle
 // ============================================================================
 (function initMobileMenu() {

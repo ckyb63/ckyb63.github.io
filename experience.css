@@ -28,7 +28,6 @@
         .hero-content {
             text-align: center;
             z-index: 10;
-            animation: fadeInUp 1s ease-out;
             position: relative;
         }
 
@@ -46,62 +45,7 @@
             margin-bottom: 2rem;
         }
 
-        .scroll-indicator {
-            position: absolute;
-            bottom: 2rem;
-            left: 50%;
-            transform: translateX(-50%);
-            animation: bounce 2s infinite;
-        }
-
-        .scroll-indicator i {
-            font-size: 2rem;
-            color: rgba(255, 255, 255, 0.6);
-        }
-
-        @keyframes bounce {
-            0%, 100% { transform: translateX(-50%) translateY(0); }
-            50% { transform: translateX(-50%) translateY(-10px); }
-        }
-
-        @keyframes fadeInUp {
-            from {
-                opacity: 0;
-                transform: translateY(30px);
-            }
-            to {
-                opacity: 1;
-                transform: translateY(0);
-            }
-        }
-
-        /* Parallax Effect */
-        .parallax-container {
-            position: relative;
-            overflow: hidden;
-        }
-
-        .parallax-bg {
-            position: absolute;
-            top: -50%;
-            left: -50%;
-            width: 200%;
-            height: 200%;
-            background: radial-gradient(circle at 50% 50%, rgba(37, 99, 235, 0.1) 0%, transparent 70%);
-            animation: rotate 20s linear infinite;
-        }
-
-        @keyframes rotate {
-            from {
-                transform: rotate(0deg);
-            }
-            to {
-                transform: rotate(360deg);
-            }
-        }
-
-
-        /* Experience Timeline Section */
+/* Experience Timeline Section */
         .experience-section {
             padding: 3rem 2rem;
             background: linear-gradient(180deg, var(--background) 0%, var(--background-alt) 100%);
@@ -328,16 +272,6 @@
             width: fit-content;
         }
 
-        /* Experience Timeline Items */
-        .timeline-item-wrapper {
-            position: relative;
-            margin-bottom: 2.5rem;
-            display: flex;
-            align-items: flex-start;
-            min-height: 150px;
-            padding-left: 80px;
-        }
-
         /* Timeline Node/Marker - Positioned on the left line */
         .timeline-node {
             position: absolute;
@@ -413,11 +347,6 @@
 
             .timeline::before {
                 left: 10px;
-            }
-
-            .timeline-item-wrapper {
-                padding-left: 50px;
-                margin-bottom: 3rem;
             }
 
             .timeline-node {
@@ -496,10 +425,6 @@
                 width: 20px;
             }
 
-            .timeline-item-wrapper {
-                padding-left: 25px;
-            }
-
             .experience-card-header {
                 padding: 1rem 1.25rem 0.75rem;
             }
@@ -514,17 +439,6 @@
             .expand-details-btn {
                 margin: 0 1.25rem 1rem;
             }
-        }
-
-        .timeline-item-wrapper {
-            opacity: 0;
-            transform: translateY(30px);
-            transition: var(--transition);
-        }
-
-        .timeline-item-wrapper.animate-in {
-            opacity: 1;
-            transform: translateY(0);
         }
 
         .experience-card {
@@ -1079,8 +993,7 @@
                 padding-right: 1.5rem;
             }
 
-
-            .job-subtitle-period {
+.job-subtitle-period {
                 flex-direction: column;
                 align-items: flex-start;
             }
@@ -1596,13 +1509,6 @@
             }
         }
 
-        /* ------------------------------------------------------------------ */
-        /* Performance Lite Overrides (for heavy/older browsers)             */
-        /* ------------------------------------------------------------------ */
-        .performance-lite .parallax-bg {
-            display: none !important;
-        }
-
         .performance-lite nav,
         .performance-lite .mobile-menu-content,
         .performance-lite .modal,
@@ -1630,12 +1536,6 @@
         .performance-lite .download-item:hover,
         .performance-lite .skill-category:hover {
             transform: none;
-        }
-
-        .performance-lite .animate-on-scroll {
-            opacity: 1 !important;
-            transform: none !important;
-            transition: none !important;
         }
 
         .performance-lite .hero-section::before {
