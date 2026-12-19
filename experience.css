@@ -880,12 +880,6 @@
             gap: 0.45rem;
         }
 
-        .skills-expertise-col-title i {
-            color: var(--primary-color);
-            font-size: 0.9rem;
-            opacity: 0.9;
-        }
-
         .skills-expertise-list {
             list-style: none;
             padding: 0;
@@ -1118,10 +1112,6 @@
             display: flex;
             align-items: center;
             gap: 0.5rem;
-        }
-
-        .toc-header i {
-            color: var(--primary-color);
         }
 
         .toc-list {

@@ -298,10 +298,6 @@
             gap: 0.25rem;
         }
 
-        .education-badge i {
-            color: var(--accent-color);
-        }
-
         /* Statistics Cards */
         .stats-grid {
             display: grid;
@@ -402,14 +398,6 @@
             white-space: nowrap;
         }
 
-        .skills-row-label i {
-            color: var(--primary-color);
-            font-size: 0.85rem;
-            width: 14px;
-            text-align: center;
-            flex-shrink: 0;
-        }
-
         .skills-expertise-from-experience {
             margin-top: 1.75rem;
             padding-top: 1.5rem;
@@ -463,12 +451,6 @@
             display: flex;
             align-items: center;
             gap: 0.45rem;
-        }
-
-        .skills-expertise-col-title i {
-            color: var(--primary-color);
-            font-size: 0.9rem;
-            opacity: 0.9;
         }
 
         .skills-expertise-list {
@@ -533,11 +515,6 @@
             background: rgba(37, 99, 235, 0.2);
             border-color: var(--primary-color);
             color: #ffffff;
-        }
-
-        .skill-tag i {
-            font-size: 0.8rem;
-            opacity: 0.7;
         }
 
         /* Overview Section */
@@ -622,11 +599,6 @@
             line-height: 1.3;
         }
 
-        .overview-card h3 i {
-            color: var(--primary-color);
-            font-size: 2rem;
-        }
-
         .overview-card p {
             font-size: 1.05rem;
             color: rgba(255, 255, 255, 0.85);
@@ -701,11 +673,6 @@
             display: flex;
             align-items: center;
             gap: 0.5rem;
-        }
-
-        .contact-col-title i {
-            color: var(--primary-color);
-            font-size: 0.95rem;
         }
 
         .contact-socials {
@@ -834,11 +801,6 @@
             gap: 0.75rem;
         }
 
-        .download-item-header i {
-            font-size: 1.5rem;
-            color: var(--primary-color);
-        }
-
         .download-item-header h4 {
             font-size: 1.1rem;
             font-weight: 600;
@@ -875,14 +837,6 @@
             background: rgba(37, 99, 235, 0.1);
             border-color: var(--primary-color);
             transform: translateX(2px);
-        }
-
-        .email-method i {
-            font-size: 1.25rem;
-            color: var(--primary-color);
-            width: 32px;
-            text-align: center;
-            flex-shrink: 0;
         }
 
         .main-info {

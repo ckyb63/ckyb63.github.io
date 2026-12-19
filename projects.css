@@ -2138,10 +2138,6 @@
             gap: 0.5rem;
         }
 
-        .toc-header i {
-            color: var(--primary-color);
-        }
-
         .toc-list {
             list-style: none;
             padding: 0;
