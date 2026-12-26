@@ -1,51 +1,132 @@
 /* Source: index-page-specific.css */
-        /* Hero Section */
-        .hero-section {
-            height: 60vh;
-            min-height: 420px;
-            position: relative;
+        /* Home first screen: intro on the left, project photo on the right */
+        .home-hero {
+            padding: 7rem 2rem 3rem;
+            background: var(--background);
+        }
+
+        .home-hero-inner {
+            max-width: 1400px;
+            margin: 0 auto;
+            display: grid;
+            grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+            gap: clamp(2rem, 5vw, 4.5rem);
+            align-items: center;
+        }
+
+        .home-hero-identity {
             display: flex;
             align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            background: linear-gradient(135deg, #0a0e27 0%, #1e3a8a 100%);
+            gap: 1.25rem;
+            margin-bottom: 1.75rem;
         }
 
-        .hero-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: 
-                radial-gradient(circle at 20% 50%, rgba(37, 99, 235, 0.1) 0%, transparent 50%),
-                radial-gradient(circle at 80% 50%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
-            z-index: 1;
+        .home-hero-headshot {
+            width: 96px;
+            height: 96px;
+            border-radius: 50%;
+            object-fit: cover;
+            flex-shrink: 0;
         }
 
-.hero-content {
-            text-align: center;
-            z-index: 10;
-            position: relative;
-        }
-
-        .hero-content h1 {
-            font-size: clamp(3rem, 8vw, 6rem);
-            font-weight: 900;
-            margin-bottom: 1rem;
-            color: #ffffff;
+        .home-hero h1 {
+            font-size: clamp(2.25rem, 4vw, 3.25rem);
+            font-weight: 700;
             letter-spacing: -0.02em;
+            line-height: 1.1;
         }
 
-        .hero-content .subtitle {
-            font-size: clamp(1.2rem, 2.5vw, 2rem);
-            color: rgba(255, 255, 255, 0.8);
-            font-weight: 400;
-            margin-bottom: 2rem;
+        .home-hero-role {
+            margin-top: 0.35rem;
+            color: rgba(255, 255, 255, 0.65);
         }
 
-/* Section Styles */
+        .home-hero-lead {
+            max-width: 34em;
+            font-size: clamp(1.2rem, 1.8vw, 1.45rem);
+            line-height: 1.45;
+            text-wrap: balance;
+        }
+
+        /* Balanced wrapping splits Chinese words, so fill each line instead */
+        html[lang="zh-Hant"] .home-hero-lead {
+            text-wrap: wrap;
+        }
+
+        .home-hero-more {
+            max-width: 38em;
+            margin-top: 1rem;
+            font-size: 1.05rem;
+            line-height: 1.65;
+            color: rgba(255, 255, 255, 0.75);
+            text-wrap: pretty;
+        }
+
+        .home-hero-links {
+            display: flex;
+            flex-wrap: wrap;
+            align-items: center;
+            gap: 1rem 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .home-hero-textlink {
+            color: #ffffff;
+            font-weight: 600;
+            text-underline-offset: 0.3em;
+            text-decoration-color: rgba(255, 255, 255, 0.4);
+        }
+
+        .home-hero-textlink:hover {
+            text-decoration-color: currentColor;
+        }
+
+        .home-hero-figure a {
+            display: block;
+        }
+
+        .home-hero-figure img {
+            display: block;
+            width: 100%;
+            height: auto;
+            border-radius: 8px;
+        }
+
+        .home-hero-figure figcaption {
+            margin-top: 0.75rem;
+            font-family: var(--font-mono);
+            font-size: 0.8rem;
+            line-height: 1.5;
+            color: rgba(255, 255, 255, 0.6);
+        }
+
+        @media (max-width: 900px) {
+            .home-hero {
+                padding: 6rem 1.5rem 2rem;
+            }
+
+            .home-hero-inner {
+                grid-template-columns: minmax(0, 1fr);
+            }
+        }
+
+        @media (max-width: 480px) {
+            .home-hero {
+                padding: 5.5rem 0.75rem 1.5rem;
+            }
+
+            .home-hero-identity {
+                gap: 1rem;
+                margin-bottom: 1.25rem;
+            }
+
+            .home-hero-headshot {
+                width: 76px;
+                height: 76px;
+            }
+        }
+
+        /* Section Styles */
         .content-section {
             padding: 3rem 2rem;
             position: relative;
@@ -166,50 +247,6 @@
             font-size: 1.5rem;
         }
 
-        .about-body {
-            display: grid;
-            grid-template-columns: auto 1fr;
-            gap: 2rem;
-            align-items: start;
-            margin-top: 1.25rem;
-        }
-
-        .about-photo {
-            position: relative;
-            flex-shrink: 0;
-        }
-
-        .about-headshot-placeholder,
-        .about-headshot {
-            width: 140px;
-            height: 140px;
-            border-radius: 50%;
-            object-fit: cover;
-            border: 2px solid rgba(255, 255, 255, 0.15);
-            box-shadow: 0 8px 24px rgba(0, 0, 0, 0.25);
-        }
-
-        .about-headshot-placeholder {
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            background: linear-gradient(135deg, rgba(255, 255, 255, 0.06) 0%, rgba(255, 255, 255, 0.02) 100%);
-            color: rgba(255, 255, 255, 0.25);
-            font-size: 3rem;
-        }
-
-        .about-photo:has(.about-headshot) .about-headshot-placeholder {
-            display: none;
-        }
-
-        .about-photo .about-headshot {
-            display: none;
-        }
-
-        .about-photo:has(.about-headshot) .about-headshot {
-            display: block;
-        }
-
         .about-info {
             display: flex;
             flex-direction: column;
@@ -228,13 +265,7 @@
             color: rgba(255, 255, 255, 0.85);
             line-height: 1.75;
             font-weight: 400;
-        }
-
-        .about-main .about-text p:first-of-type {
-            font-size: 1.2rem;
-            font-weight: 600;
-            color: rgba(255, 255, 255, 0.95);
-            line-height: 1.5;
+            max-width: 48rem;
         }
 
         .education-block {
@@ -246,6 +277,24 @@
             display: flex;
             flex-direction: column;
             gap: 0.25rem;
+        }
+
+        .education-item + .education-item {
+            margin-top: 1.25rem;
+        }
+
+        @media (min-width: 969px) {
+            .about-info {
+                display: grid;
+                grid-template-columns: minmax(0, 3fr) minmax(0, 2fr);
+                gap: 3rem;
+            }
+
+            .education-block {
+                padding: 0 0 0 3rem;
+                border-top: none;
+                border-left: 1px solid rgba(255, 255, 255, 0.1);
+            }
         }
 
         .education-school-line {
@@ -955,31 +1004,9 @@
                 border-radius: 8px;
             }
 
-            .about-body {
-                display: flex;
-                flex-direction: column;
-                align-items: center;
-                gap: 1rem;
-            }
-
-            .about-photo {
-                order: 1;
-                align-self: center;
-            }
-
-            .about-info {
-                order: 2;
-                width: 100%;
-            }
-
             .about-main p {
                 font-size: 0.98rem;
                 line-height: 1.65;
-            }
-
-            .about-main .about-text p:first-of-type {
-                font-size: 1.05rem;
-                line-height: 1.45;
             }
 
             .contact-layout {
@@ -1035,11 +1062,6 @@
         }
 
         @media (max-width: 640px) {
-            .about-headshot-placeholder,
-            .about-headshot {
-                width: 104px;
-                height: 104px;
-            }
 
             .skills-row {
                 grid-template-columns: 1fr;

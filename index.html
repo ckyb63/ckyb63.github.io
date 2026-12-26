@@ -75,10 +75,29 @@
 
     <main id="main-content">
     <!-- Hero Section -->
-    <section class="hero-section">
-        <div class="hero-content">
-            <h1 data-i18n="hero.index.title">Max Chen</h1>
-            <p class="subtitle" data-i18n="hero.index.subtitle">Robotics Engineer | Graduate Researcher</p>
+    <section class="home-hero">
+        <div class="home-hero-inner">
+            <div class="home-hero-text">
+                <div class="home-hero-identity">
+                    <img src="pictures/Max_Chen.webp" alt="Max Chen" class="home-hero-headshot" width="480" height="480">
+                    <div>
+                        <h1 data-i18n="hero.index.title">Max Chen</h1>
+                        <p class="home-hero-role" data-i18n="hero.index.subtitle">Robotics Engineer | Graduate Researcher</p>
+                    </div>
+                </div>
+                <p class="home-hero-lead" data-i18n="hero.index.intro1">I'm a master's student at Purdue, doing research in a lab that works on sensors and sound.</p>
+                <p class="home-hero-more" data-i18n="hero.index.intro2">I've also made 100+ robotics kits for K-12 students, put together a silicon wafer probe station, and programmed a rally car to drive itself.</p>
+                <div class="home-hero-links">
+                    <a href="projects.html" class="overview-link" data-i18n="sections.overview.viewProjectPortfolio">See my projects</a>
+                    <a href="#downloads" class="home-hero-textlink" data-i18n="nav.downloads">Resume & CV</a>
+                </div>
+            </div>
+            <figure class="home-hero-figure">
+                <a href="projects.html#autonomous-rally-car">
+                    <img src="pictures/442_Car.webp" alt="Autonomous rally car with a LIDAR sensor on top and its electronics exposed" width="1600" height="1200" fetchpriority="high">
+                </a>
+                <figcaption data-i18n="hero.index.photoCaption">Autonomous rally car, MFET 442. 3rd place in the KNOY 500 with a 48-second lap.</figcaption>
+            </figure>
         </div>
     </section>
 
@@ -89,18 +108,13 @@
             <div class="about-education-layout">
                 <div class="about-main">
                     <div class="about-body">
-                        <div class="about-photo" id="aboutPhoto">
-                            <!-- To add your headshot, uncomment and set src: <img src="pictures/headshot.jpg" alt="Max Chen" class="about-headshot"> -->
-                            <img src="pictures/Max_Chen.webp" alt="Max Chen" class="about-headshot">
-                            <div class="about-headshot-placeholder" aria-hidden="true"><i class="fas fa-user"></i></div>
-                        </div>
                         <div class="about-info">
                             <div class="about-text">
                                 <p data-i18n="sections.about.para1">
-                                    Robotics Engineer and Graduate Researcher pursuing a Master of Science in Engineering Technology at Purdue University, with proven expertise spanning AI, embedded systems, and hardware design.
+                                    I work with Professor Noori in the SEAT Lab. I started there as an undergrad in 2024, automating earphone impedance measurements, and co-authored a paper on using machine learning to tell how deep an earphone sits in the ear canal. After graduating in 2025 I did my military service in Taiwan, then came back in 2026 for my master's.
                                 </p>
                                 <p data-i18n="sections.about.para2">
-                                    Specialized in computer vision, machine learning, and full-stack robotics development from PCB design to edge AI deployment. Currently conducting research under Professor Noori, with a unique background combining robotics research and audio engineering across interdisciplinary domains.
+                                    My projects usually mix hardware and code. My senior capstone was a vending machine that uses a camera to spot missing safety gear, then dispenses it. At HIRoLab I designed microcontroller boards for teaching and made prosthetic leg adapters for biomechanics research.
                                 </p>
                             </div>
                             <div class="education-block" aria-label="Education">
@@ -224,24 +238,24 @@
                     <h3><span data-i18n="sections.overview.cardExperienceTitle">Experience</span></h3>
                     <ul class="overview-list">
                         <li class="overview-list-item">
-                            <span class="overview-item-role">Graduate Research Assistant</span>
-                            <span class="overview-item-meta">SEAT Lab (Prof. Noori) · Purdue · 2024–</span>
+                            <span class="overview-item-role" data-i18n="sections.overview.exp1Role">Graduate Research Assistant</span>
+                            <span class="overview-item-meta" data-i18n="sections.overview.exp1Meta">SEAT Lab (Prof. Noori) · Purdue · 2024–</span>
                         </li>
                         <li class="overview-list-item">
-                            <span class="overview-item-role">Military Service</span>
-                            <span class="overview-item-meta">ROC Air Force · 2025</span>
+                            <span class="overview-item-role" data-i18n="sections.overview.exp2Role">Military Service</span>
+                            <span class="overview-item-meta" data-i18n="sections.overview.exp2Meta">ROC Air Force · 2025</span>
                         </li>
                         <li class="overview-list-item">
-                            <span class="overview-item-role">Engineering Intern</span>
-                            <span class="overview-item-meta">Purdue Applied Research Inst. · 2024</span>
+                            <span class="overview-item-role" data-i18n="sections.overview.exp3Role">Engineering Intern</span>
+                            <span class="overview-item-meta" data-i18n="sections.overview.exp3Meta">Purdue Applied Research Inst. · 2024</span>
                         </li>
                         <li class="overview-list-item">
-                            <span class="overview-item-role">Robotics Research Assistant</span>
-                            <span class="overview-item-meta">HIRoLab · 2022–2025</span>
+                            <span class="overview-item-role" data-i18n="sections.overview.exp4Role">Robotics Research Assistant</span>
+                            <span class="overview-item-meta" data-i18n="sections.overview.exp4Meta">HIRoLab · 2022–2025</span>
                         </li>
                     </ul>
                     <a href="experience.html" class="overview-link">
-                        <span data-i18n="sections.overview.viewDetailedExperience">View Detailed Experience</span> <i class="fas fa-arrow-right"></i>
+                        <span data-i18n="sections.overview.viewDetailedExperience">See all experience</span> <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
 
@@ -249,24 +263,24 @@
                     <h3><span data-i18n="sections.overview.cardProjectsTitle">Projects</span></h3>
                     <ul class="overview-list">
                         <li class="overview-list-item">
-                            <span class="overview-item-role">AI PPE Detection System</span>
-                            <span class="overview-item-meta">Computer vision · edge AI deployment</span>
+                            <span class="overview-item-role" data-i18n="sections.overview.proj1Role">PPE Vending Machine</span>
+                            <span class="overview-item-meta" data-i18n="sections.overview.proj1Meta">Spots missing safety gear and dispenses it</span>
                         </li>
                         <li class="overview-list-item">
-                            <span class="overview-item-role">Educational Robotics Kits</span>
-                            <span class="overview-item-meta">100+ units manufactured & shipped</span>
+                            <span class="overview-item-role" data-i18n="sections.overview.proj2Role">Classroom Robotics Kits</span>
+                            <span class="overview-item-meta" data-i18n="sections.overview.proj2Meta">100+ made for K-12 students</span>
                         </li>
                         <li class="overview-list-item">
-                            <span class="overview-item-role">Research Hardware & Software</span>
-                            <span class="overview-item-meta">Custom PCB design to edge deployment</span>
+                            <span class="overview-item-role" data-i18n="sections.overview.proj3Role">Silicon Wafer Probe Station</span>
+                            <span class="overview-item-meta" data-i18n="sections.overview.proj3Meta">Motion controller and automated measurements</span>
                         </li>
                         <li class="overview-list-item">
-                            <span class="overview-item-role">JASA Publication</span>
-                            <span class="overview-item-meta">Acoustical Society of America · 2026</span>
+                            <span class="overview-item-role" data-i18n="sections.overview.proj4Role">Paper in JASA</span>
+                            <span class="overview-item-meta" data-i18n="sections.overview.proj4Meta">Speakers as sensors · 2026</span>
                         </li>
                     </ul>
                     <a href="projects.html" class="overview-link">
-                        <span data-i18n="sections.overview.viewProjectPortfolio">View Project Portfolio</span> <i class="fas fa-arrow-right"></i>
+                        <span data-i18n="sections.overview.viewProjectPortfolio">See my projects</span> <i class="fas fa-arrow-right"></i>
                     </a>
                 </div>
             </div>
@@ -277,25 +291,17 @@
     <section id="contact" class="content-section">
         <div class="section-container">
             <div class="section-header">
-                <h2 data-i18n="sections.contact.title">Connect & Resources</h2>
+                <h2 data-i18n="sections.contact.title">Contact & Resources</h2>
             </div>
             <div class="contact-layout">
                 <!-- Contact -->
                 <div class="contact-col">
                     <h3 class="contact-col-title"><span data-i18n="sections.contact.emailTitle">Contact</span></h3>
                     <div class="email-methods">
-                        <a href="mailto:chen3901@purdue.edu?cc=ckyb63@gmail.com" class="email-method">
+                        <a href="mailto:chen3901@purdue.edu" class="email-method">
                             <div class="main-info">
                                 <strong data-i18n="sections.contact.universityLabel">University</strong>
                                 <span>chen3901@purdue.edu</span>
-                                <small data-i18n="sections.contact.universityHint">Academic & research</small>
-                            </div>
-                        </a>
-                        <a href="mailto:ckyb63@gmail.com" class="email-method">
-                            <div class="main-info">
-                                <strong data-i18n="sections.contact.personalLabel">Personal</strong>
-                                <span>ckyb63@gmail.com</span>
-                                <small data-i18n="sections.contact.personalHint">General & projects</small>
                             </div>
                         </a>
                     </div>
@@ -319,7 +325,7 @@
                         <div class="download-item-header">
                             <h4 data-i18n="sections.contact.resumeTitle">Resume</h4>
                         </div>
-                        <p class="download-item-description" data-i18n="sections.contact.resumeDescription">One-page professional summary highlighting key skills and experience</p>
+                        <p class="download-item-description" data-i18n="sections.contact.resumeDescription">The one-page version</p>
                         <div class="download-options">
                             <button class="download-btn" onclick="openResumeModal()">
                                 <i class="fas fa-eye"></i>
@@ -335,7 +341,7 @@
                         <div class="download-item-header">
                             <h4 data-i18n="sections.contact.cvTitle">CV</h4>
                         </div>
-                        <p class="download-item-description" data-i18n="sections.contact.cvDescription">Comprehensive academic and research background with publications</p>
+                        <p class="download-item-description" data-i18n="sections.contact.cvDescription">The full version, with publications</p>
                         <div class="download-options">
                             <button class="download-btn" onclick="openCVModal()">
                                 <i class="fas fa-eye"></i>
