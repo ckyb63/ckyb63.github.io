@@ -169,14 +169,14 @@ function toggleEarlierExperiences(button) {
         button.classList.remove('expanded');
         const span = button.querySelector('span');
         if (span) {
-            span.textContent = getI18nText('sections.experience.earlierToggle', 'View Earlier Experiences & Education');
+            span.textContent = getI18nText('sections.experience.earlierToggle', 'Show high school');
         }
     } else {
         content.classList.add('expanded');
         button.classList.add('expanded');
         const span = button.querySelector('span');
         if (span) {
-            span.textContent = getI18nText('sections.experience.earlierToggleHide', 'Hide Earlier Experiences & Education');
+            span.textContent = getI18nText('sections.experience.earlierToggleHide', 'Hide high school');
         }
     }
 }
