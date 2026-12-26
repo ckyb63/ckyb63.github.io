@@ -47,22 +47,22 @@
             </div>
             <ul class="toc-list">
                 <li class="toc-item">
-                    <a href="#projects" class="toc-link" data-i18n="sections.projects.tocProjects">Portfolio</a>
+                    <a href="#projects" class="toc-link" data-i18n="sections.projects.tocProjects">Projects</a>
                 </li>
                 <li class="toc-item">
-                    <a href="#ppe-vending-machine" class="toc-link" data-i18n="sections.projects.tocPPE">PPE AI Vending Machine</a>
+                    <a href="#ppe-vending-machine" class="toc-link" data-i18n="sections.projects.tocPPE">PPE A.I. Vending Machine</a>
                 </li>
                 <li class="toc-item">
-                    <a href="#educational-robotics" class="toc-link" data-i18n="sections.projects.tocEduRobotics">Educational Robotics</a>
+                    <a href="#educational-robotics" class="toc-link" data-i18n="sections.projects.tocEduRobotics">Classroom Robotics Kits</a>
                 </li>
                 <li class="toc-item">
                     <a href="#autonomous-rally-car" class="toc-link" data-i18n="sections.projects.tocRallyCar">Autonomous Rally Car</a>
                 </li>
                 <li class="toc-item">
-                    <a href="#research-development" class="toc-link" data-i18n="sections.projects.tocRD">Research & Development</a>
+                    <a href="#research-development" class="toc-link" data-i18n="sections.projects.tocRD">Silicon Wafer Probe Station</a>
                 </li>
                 <li class="toc-item">
-                    <a href="#project-gallery" class="toc-link" data-i18n="sections.projects.tocGallery">Gallery & media</a>
+                    <a href="#project-gallery" class="toc-link" data-i18n="sections.projects.tocGallery">Photos and Videos</a>
                 </li>
             </ul>
         </div>
@@ -106,11 +106,11 @@
     </div>
 
     <main id="main-content">
-    <!-- Hero Section -->
-    <section class="hero-section">
-        <div class="hero-content">
-            <h1 data-i18n="hero.projects.title">Project Portfolio</h1>
-            <p data-i18n="hero.projects.subtitle">Robotics • AI • Engineering Solutions</p>
+    <!-- Page Title -->
+    <section class="page-header">
+        <div class="page-header-inner">
+            <h1 data-i18n="hero.projects.title">Projects</h1>
+            <p data-i18n="hero.projects.subtitle">Things I've built in class, in research labs and at an internship.</p>
         </div>
     </section>
 
@@ -118,18 +118,18 @@
     <section id="projects" class="content-section portfolio-section first-content-section">
         <div class="section-container">
             <div class="portfolio-grid">
-                <!-- PPE AI Vending Machine -->
+                <!-- PPE A.I. Vending Machine -->
                 <article id="ppe-vending-machine" class="portfolio-card">
-                    <a href="#" class="portfolio-card-image-link" onclick="openProjectModal(this); return false;" aria-label="View PPE AI Vending Machine details">
+                    <a href="#" class="portfolio-card-image-link" onclick="openProjectModal(this); return false;" aria-label="View PPE A.I. Vending Machine details">
                         <picture>
                             <source srcset="pictures/ai_vending_machine.webp" type="image/webp">
-                            <img src="pictures/ai_vending_machine.webp" alt="PPE AI Vending Machine" loading="lazy">
+                            <img src="pictures/ai_vending_machine.webp" alt="PPE A.I. Vending Machine" loading="lazy">
                         </picture>
-                        <span class="portfolio-badge" data-i18n="sections.projects.badgeCapstone">Senior Capstone Project</span>
+                        <span class="portfolio-badge" data-i18n="sections.projects.badgeCapstone">Senior Capstone</span>
                     </a>
                     <div class="portfolio-card-body">
                         <h3 class="portfolio-card-title" data-i18n="sections.projects.ppeTitle">PPE A.I. Vending Machine</h3>
-                        <p class="portfolio-card-desc" data-i18n="sections.projects.ppeDesc">Built an AI-powered PPE vending system that detects missing gear in real time and automatically dispenses required equipment to improve workplace safety.</p>
+                        <p class="portfolio-card-desc" data-i18n="sections.projects.ppeDesc">A vending machine that checks you on camera for missing safety gear, then dispenses what you need.</p>
                         <div class="portfolio-tags">
                             <span class="tech-tag primary">Computer Vision</span>
                             <span class="tech-tag">YOLO</span>
@@ -139,7 +139,7 @@
                         <div class="portfolio-card-actions">
                             <a href="https://ckyb63.github.io/capstone_T54_gui" target="_blank" rel="noopener noreferrer" class="portfolio-btn primary">
                                 <i class="fas fa-external-link-alt"></i>
-                                <span data-i18n="sections.projects.viewProjectWebsite">View Project Website</span>
+                                <span data-i18n="sections.projects.viewProjectWebsite">Project website</span>
                             </a>
                             <button type="button" class="portfolio-btn secondary" onclick="openProjectModal(this)">
                                 <span data-i18n="sections.projects.showMoreDetails">View details</span>
@@ -149,22 +149,14 @@
                     <div class="project-detail-body" hidden>
                         <div class="detail-modal-layout has-aside">
                             <div class="detail-modal-main">
-                                <h4 data-i18n="sections.projects.modalOverview">Overview</h4>
-                                <p data-i18n="sections.projects.ppeModalOverview">Senior capstone project delivering a computer-vision PPE compliance workflow: detect missing gear in real time, then trigger automated dispensing for immediate safety intervention.</p>
-                                <div class="detail-modal-meta">
-                                    <p><strong data-i18n="sections.projects.roleLabel">Role:</strong> <span data-i18n="sections.projects.ppeRole">Computer vision and integration lead</span></p>
-                                    <p><strong data-i18n="sections.projects.scopeLabel">Scope:</strong> <span data-i18n="sections.projects.ppeScope">YOLO model training, edge deployment, hardware integration, GUI development</span></p>
-                                    <p><strong data-i18n="sections.projects.outcomeLabel">Outcome:</strong> <span data-i18n="sections.projects.ppeOutcome">Built an end-to-end PPE compliance system that detects missing gear and triggers automated dispensing</span></p>
-                                </div>
-                                <h4 data-i18n="sections.projects.keyFeatures">Key Features</h4>
+                                <p data-i18n="sections.projects.ppeModalOverview">My senior capstone, built with a team. A camera checks whether a worker is wearing the right protective equipment (PPE), and the machine dispenses whatever is missing. I led the computer vision and system integration.</p>
                                 <ul>
-                                    <li data-i18n="sections.projects.ppeKf1">Real-time PPE detection via AI camera and custom-trained YOLO model</li>
-                                    <li data-i18n="sections.projects.ppeKf2">Automated dispensing of missing Personal Protective Equipment to workers</li>
-                                    <li data-i18n="sections.projects.ppeKf3">Edge deployment on Nvidia Jetson Orin Nano with PySide6 GUI</li>
-                                    <li data-i18n="sections.projects.ppeKf4">Hardware integration and networking for end-to-end system operation</li>
+                                    <li data-i18n="sections.projects.ppeKf1">Trained a custom YOLO model to recognize PPE in real time.</li>
+                                    <li data-i18n="sections.projects.ppeKf2">Linked the detection to the machine, so it dispenses missing items by itself.</li>
+                                    <li data-i18n="sections.projects.ppeKf3">Ran it on an Nvidia Jetson Orin Nano, with a GUI made in PySide6.</li>
+                                    <li data-i18n="sections.projects.ppeKf4">Connected the hardware and set up the networking between the parts.</li>
                                 </ul>
-                                <h4 data-i18n="sections.projects.technicalImplementation">Technical Implementation</h4>
-                                <p><span data-i18n="sections.projects.ppeTechStack">Python, PySide6, OpenCV, YOLO, Nvidia Jetson Orin Nano. Full project site:</span></p>
+                                <p><span data-i18n="sections.projects.ppeTechStack">Built with Python, PySide6, OpenCV, YOLO and an Nvidia Jetson Orin Nano.</span></p>
                                 <p><a href="https://ckyb63.github.io/capstone_T54_gui" target="_blank" rel="noopener noreferrer" class="modal-action-link"><i class="fas fa-globe"></i> ckyb63.github.io/capstone_T54_gui</a></p>
                             </div>
                             <div class="detail-modal-aside">
@@ -179,16 +171,16 @@
 
                 <!-- Educational Robotics -->
                 <article id="educational-robotics" class="portfolio-card">
-                    <a href="#" class="portfolio-card-image-link" onclick="openProjectModal(this); return false;" aria-label="View Educational Robotics details">
+                    <a href="#" class="portfolio-card-image-link" onclick="openProjectModal(this); return false;" aria-label="View Classroom Robotics Kits details">
                         <picture>
                             <source srcset="pictures/Nuplator_1.webp" type="image/webp">
-                            <img src="pictures/Nuplator_1.webp" alt="Educational Robotics" loading="lazy">
+                            <img src="pictures/Nuplator_1.webp" alt="Nuplator robotic arm kit" loading="lazy">
                         </picture>
                         <span class="portfolio-badge" data-i18n="sections.projects.badgeResearch">Research Project</span>
                     </a>
                     <div class="portfolio-card-body">
-                        <h3 class="portfolio-card-title" data-i18n="sections.projects.eduRoboticsTitle">Educational Robotics</h3>
-                        <p class="portfolio-card-desc" data-i18n="sections.projects.eduRoboticsDesc">Educational robotics program designed to engage K-12 students in STEM learning through hands-on robotics experiences. Includes custom hardware design, manufacturing, and comprehensive curriculum development.</p>
+                        <h3 class="portfolio-card-title" data-i18n="sections.projects.eduRoboticsTitle">Classroom Robotics Kits</h3>
+                        <p class="portfolio-card-desc" data-i18n="sections.projects.eduRoboticsDesc">Designed and made 100+ robotic arm kits, called Nuplator, for teaching robotics to K-12 students.</p>
                         <div class="portfolio-tags">
                             <span class="tech-tag primary">ROS</span>
                             <span class="tech-tag">Arduino</span>
@@ -198,7 +190,7 @@
                         <div class="portfolio-card-actions">
                             <a href="https://dx.doi.org/10.1007/s41686-025-00102-9" target="_blank" rel="noopener noreferrer" class="portfolio-btn primary">
                                 <i class="fas fa-file-alt"></i>
-                                <span data-i18n="sections.experience.viewPublication">View Publication</span>
+                                <span data-i18n="sections.projects.readPaper">Read the paper</span>
                             </a>
                             <button type="button" class="portfolio-btn secondary" onclick="openProjectModal(this)">
                                 <span data-i18n="sections.projects.showMoreDetails">View details</span>
@@ -208,18 +200,14 @@
                     <div class="project-detail-body" hidden>
                         <div class="detail-modal-layout has-aside">
                             <div class="detail-modal-main">
-                                <h4 data-i18n="sections.projects.modalOverview">Overview</h4>
-                                <p data-i18n="sections.projects.eduModalOverview">This research initiative at HIRoLab brings hands-on robotics to K–12 education through custom hardware, curriculum development, and scalable kit manufacturing.</p>
-                                <h4 data-i18n="sections.projects.educationalImpact">Educational Impact</h4>
+                                <p data-i18n="sections.projects.eduModalOverview">Nuplator is a robotic arm kit from HIRoLab that brings hands-on robotics into K-12 classrooms. I worked on the hardware, the manufacturing and the lessons.</p>
                                 <ul>
-                                    <li data-i18n="sections.projects.eduImpact1">Designed and fabricated over 100 STEM-education robotic kits for K-12 students</li>
-                                    <li data-i18n="sections.projects.eduImpact2">Developed comprehensive standards-based curriculum for 2-week robotics programs</li>
+                                    <li data-i18n="sections.projects.eduImpact1">Designed and made over 100 kits.</li>
+                                    <li data-i18n="sections.projects.eduImpact2">Wrote a two-week robotics curriculum that follows teaching standards.</li>
+                                    <li data-i18n="sections.projects.eduTech1">Designed a custom PCB for the teaching microcontroller boards.</li>
+                                    <li data-i18n="sections.projects.eduTech2">Built a circuit on a Microchip platform that controls the arm with muscle signals (EMG).</li>
                                 </ul>
-                                <h4 data-i18n="sections.projects.technicalComponents">Technical Components</h4>
-                                <ul>
-                                    <li data-i18n="sections.projects.eduTech1">Created custom Printed Circuit Board (PCB) design for educational microcontroller boards</li>
-                                    <li data-i18n="sections.projects.eduTech2">Implemented EMG circuit to control robot arm based on Microchip platform</li>
-                                </ul>
+                                <p><span data-i18n="sections.projects.eduTech3">Built with ROS, Arduino, laser cutting and custom PCBs.</span></p>
                             </div>
                             <div class="detail-modal-aside">
                                 <div class="detail-modal-media">
@@ -249,8 +237,8 @@
                         <span class="portfolio-badge" data-i18n="sections.projects.badgeCourse">Course Project</span>
                     </a>
                     <div class="portfolio-card-body">
-                        <h3 class="portfolio-card-title" data-i18n="sections.projects.rallyCarTitle">Autonomous Rally Car Race</h3>
-                        <p class="portfolio-card-desc" data-i18n="sections.projects.rallyCarDesc">Developed a ROS-based autonomous rally stack with LIDAR wall/lane following and waypoint navigation, achieving a 48-second lap and 3rd place in KNOY 500.</p>
+                        <h3 class="portfolio-card-title" data-i18n="sections.projects.rallyCarTitle">Autonomous Rally Car</h3>
+                        <p class="portfolio-card-desc" data-i18n="sections.projects.rallyCarDesc">Programmed a rally car to race around Knoy Hall by itself. It finished 3rd with a 48-second lap.</p>
                         <div class="portfolio-tags">
                             <span class="tech-tag primary">ROS</span>
                             <span class="tech-tag primary">SLAM</span>
@@ -260,7 +248,7 @@
                         <div class="portfolio-card-actions">
                             <a href="https://github.com/ckyb63/MFET442-Team6-Exploding-Car.git" target="_blank" rel="noopener noreferrer" class="portfolio-btn primary">
                                 <i class="fab fa-github"></i>
-                                <span data-i18n="sections.projects.viewCode">View Code</span>
+                                <span data-i18n="sections.projects.viewCode">See the code</span>
                             </a>
                             <button type="button" class="portfolio-btn secondary" onclick="openProjectModal(this)">
                                 <span data-i18n="sections.projects.showMoreDetails">View details</span>
@@ -270,25 +258,16 @@
                     <div class="project-detail-body" hidden>
                         <div class="detail-modal-layout has-aside">
                             <div class="detail-modal-main">
-                                <h4 data-i18n="sections.projects.modalOverview">Overview</h4>
-                                <p data-i18n="sections.projects.rallyModalOverview">Built and tuned an autonomous navigation pipeline for MFET 442, combining wall following and map-based waypoint control with AMCL/Hector SLAM for competition reliability.</p>
-                                <div class="detail-modal-meta">
-                                    <p><strong data-i18n="sections.projects.roleLabel">Role:</strong> <span data-i18n="sections.projects.rallyRole">Autonomy and controls contributor</span></p>
-                                    <p><strong data-i18n="sections.projects.scopeLabel">Scope:</strong> <span data-i18n="sections.projects.rallyScope">LIDAR-based wall/lane following, waypoint navigation, AMCL/SLAM integration</span></p>
-                                    <p><strong data-i18n="sections.projects.outcomeLabel">Outcome:</strong> <span data-i18n="sections.projects.rallyOutcome">Placed 3rd in KNOY 500 with a 48-second lap using a robust ROS navigation stack</span></p>
-                                </div>
-                                <h4 data-i18n="sections.projects.keyAchievements">Key Achievements</h4>
+                                <p data-i18n="sections.projects.rallyModalOverview">My final project for MFET 442. The KNOY 500 is a race around the first floor of Knoy Hall for cars that drive themselves. I wrote the code for Team 6's car, which finished third with a 48-second lap.</p>
                                 <ul>
-                                    <li data-i18n="sections.projects.rallyKa1">Developed autonomous navigation system for rally car with a third place (48 seconds) finish in the KNOY 500 competition around the first floor of Knoy Hall (Polytechnic Institute Building)</li>
-                                    <li data-i18n="sections.projects.rallyKa2">Implemented wall and lane following algorithm using LIDAR distance measurements and Proportional-Derivative (PD) control</li>
-                                    <li data-i18n="sections.projects.rallyKa3">Developed waypoint navigation system with Adaptive Monte Carlo Localization (AMCL) and Hector mapping</li>
-                                    <li data-i18n="sections.projects.rallyKa4">Integrated Inertial Measurement Unit (IMU) and LIDAR sensor readings for robust autonomous navigation</li>
+                                    <li data-i18n="sections.projects.rallyKa2">Wrote wall and lane following with LIDAR distances and PD control.</li>
+                                    <li data-i18n="sections.projects.rallyKa3">Got the car to follow waypoints on a map, using Hector for mapping and AMCL to work out where it is.</li>
+                                    <li data-i18n="sections.projects.rallyKa4">Combined IMU and LIDAR readings to make the navigation more reliable.</li>
                                 </ul>
-                                <h4 data-i18n="sections.projects.technicalImplementation">Technical Implementation</h4>
-                                <p><span data-i18n="sections.projects.rallyTechStack">ROS, SLAM, path planning, LIDAR, AMCL, PD control, sensor fusion. Repository:</span></p>
+                                <p><span data-i18n="sections.projects.rallyTechStack">Built with ROS, LIDAR, an IMU, AMCL, Hector and PD control.</span></p>
                                 <p><a href="https://github.com/ckyb63/MFET442-Team6-Exploding-Car" target="_blank" rel="noopener noreferrer" class="modal-action-link"><i class="fab fa-github"></i> GitHub</a></p>
-                                <h4 data-i18n="sections.projects.projectVideos">Project Videos</h4>
-                                <p class="detail-modal-videos-intro" data-i18n="sections.projects.videosPlayable">Watch the demos below or open on YouTube.</p>
+                                <h4 data-i18n="sections.projects.projectVideos">Videos</h4>
+                                <p class="detail-modal-videos-intro" data-i18n="sections.projects.videosPlayable">Watch below, or on YouTube:</p>
                                 <p class="detail-modal-links">
                                     <a href="https://www.youtube.com/watch?v=4C2afGXk0eE" target="_blank" rel="noopener noreferrer" class="modal-action-link"><i class="fab fa-youtube"></i> Demo 1</a>
                                     <span aria-hidden="true"> · </span>
@@ -334,7 +313,7 @@
                     </div>
                     <div class="portfolio-card-body">
                         <h3 class="portfolio-card-title" data-i18n="sections.projects.rdWaferTitle">Silicon Wafer Probe Station</h3>
-                        <p class="portfolio-card-desc" data-i18n="sections.projects.rdWaferDesc">Integrated and optimized a silicon wafer probe station prototype, adding custom controls and automated measurement workflows for semiconductor testing.</p>
+                        <p class="portfolio-card-desc" data-i18n="sections.projects.rdWaferDesc">Put together a prototype station for testing silicon wafers, then built its controls and automated its measurements.</p>
                         <div class="portfolio-tags">
                             <span class="tech-tag">PARI</span>
                             <span class="tech-tag">Microelectronics</span>
@@ -347,18 +326,11 @@
                     <div class="project-detail-body" hidden>
                         <div class="detail-modal-layout has-aside">
                             <div class="detail-modal-main">
-                                <h4 data-i18n="sections.projects.modalOverview">Overview</h4>
-                                <p data-i18n="sections.projects.rdWaferModalOverview">At Purdue Applied Research Institute's microelectronics lab, I integrated and optimized a prototype wafer probe station, then implemented automation and measurement workflows for repeatable semiconductor testing.</p>
-                                <div class="detail-modal-meta">
-                                    <p><strong data-i18n="sections.projects.roleLabel">Role:</strong> <span data-i18n="sections.projects.waferRole">Engineering intern for system integration and automation</span></p>
-                                    <p><strong data-i18n="sections.projects.scopeLabel">Scope:</strong> <span data-i18n="sections.projects.waferScope">Probe station assembly, linear rail control design, GUI-assisted automated measurements</span></p>
-                                    <p><strong data-i18n="sections.projects.outcomeLabel">Outcome:</strong> <span data-i18n="sections.projects.waferOutcome">Delivered a working wafer test setup with improved repeatability and faster measurement workflows</span></p>
-                                </div>
-                                <p><strong data-i18n="sections.projects.rdWaferAchieve">Technical Achievements</strong></p>
+                                <p data-i18n="sections.projects.rdWaferModalOverview">My internship project at the Purdue Applied Research Institute's microelectronics lab. I got a prototype wafer probe station working, then automated its measurements to make them faster and more repeatable.</p>
                                 <ul>
-                                    <li data-i18n="sections.projects.rdWafer1">Integrated diverse components into cohesive testing system</li>
-                                    <li data-i18n="sections.projects.rdWafer2">Designed custom controller for linear positioning rails</li>
-                                    <li data-i18n="sections.projects.rdWafer3">Implemented automated measurement protocols with custom GUI</li>
+                                    <li data-i18n="sections.projects.rdWafer1">Assembled the station from a mix of different parts.</li>
+                                    <li data-i18n="sections.projects.rdWafer2">Designed a controller for its linear positioning rails.</li>
+                                    <li data-i18n="sections.projects.rdWafer3">Made a GUI that runs the measurements automatically.</li>
                                 </ul>
                             </div>
                             <div class="detail-modal-aside">
@@ -367,7 +339,7 @@
                                     <img src="pictures/Wafer_Probe_1.webp" alt="Silicon Wafer Probe Station overview" loading="lazy">
                                 </div>
                                 <div class="detail-modal-media">
-                                    <p class="detail-modal-media-caption" data-i18n="sections.projects.galleryWafer2Title">Wafer probe station (detail)</p>
+                                    <p class="detail-modal-media-caption" data-i18n="sections.projects.galleryWafer2Title">Silicon Wafer Probe Station (detail)</p>
                                     <img src="pictures/Wafer_Probe_2.webp" alt="Wafer probe station detail" loading="lazy">
                                 </div>
                             </div>
@@ -377,16 +349,16 @@
 
                 <!-- Audio Impedance Measurement -->
                 <article class="portfolio-card">
-                    <div class="portfolio-card-image-link" onclick="openProjectModal(this); return false;" aria-label="View Audio Impedance Measurement System details">
+                    <div class="portfolio-card-image-link" onclick="openProjectModal(this); return false;" aria-label="View Earphone Impedance Measurement details">
                         <picture>
                             <source srcset="pictures/Ear_Impedance_1.webp" type="image/webp">
-                            <img src="pictures/Ear_Impedance_1.webp" alt="Audio Impedance Measurement System" loading="lazy" data-gallery-key="Ear">
+                            <img src="pictures/Ear_Impedance_1.webp" alt="Earphone Impedance Measurement" loading="lazy" data-gallery-key="Ear">
                         </picture>
                         <span class="portfolio-badge" data-i18n="sections.projects.badgeResearch">Research Project</span>
                     </div>
                     <div class="portfolio-card-body">
-                        <h3 class="portfolio-card-title" data-i18n="sections.projects.rdAudioTitle">Audio Impedance Measurement System</h3>
-                        <p class="portfolio-card-desc" data-i18n="sections.projects.rdAudioDesc">Improved and automated data collection system for earphone impedance measurements using Python scripting and creating procedures.</p>
+                        <h3 class="portfolio-card-title" data-i18n="sections.projects.rdAudioTitle">Earphone Impedance Measurement</h3>
+                        <p class="portfolio-card-desc" data-i18n="sections.projects.rdAudioDesc">Python tools and test procedures that automate earphone impedance measurements at the SEAT Lab.</p>
                         <div class="portfolio-tags">
                             <span class="tech-tag">SEAT Lab</span>
                             <span class="tech-tag">Python</span>
@@ -395,15 +367,15 @@
                         <div class="portfolio-card-actions">
                             <a href="https://doi.org/10.1121/10.0043165" target="_blank" rel="noopener noreferrer" class="portfolio-btn primary">
                                 <i class="fas fa-file-lines"></i>
-                                <span>View JASA Publication</span>
+                                <span data-i18n="sections.experience.linkJasa">Read the JASA paper</span>
                             </a>
                             <a href="https://doi.org/10.5703/1288284317876" target="_blank" rel="noopener noreferrer" class="portfolio-btn primary">
                                 <i class="fas fa-file-alt"></i>
-                                <span data-i18n="sections.experience.viewPublicationExtended">View Publication</span>
+                                <span data-i18n="sections.experience.linkPoster">Read the symposium abstract</span>
                             </a>
                             <a href="https://seat-lab.github.io/" target="_blank" rel="noopener noreferrer" class="portfolio-btn secondary">
                                 <i class="fas fa-globe"></i>
-                                <span>SEAT Lab Website</span>
+                                <span data-i18n="sections.projects.seatLabSite">SEAT Lab website</span>
                             </a>
                             <button type="button" class="portfolio-btn secondary" onclick="openProjectModal(this)">
                                 <span data-i18n="sections.projects.showMoreDetails">View details</span>
@@ -413,28 +385,21 @@
                     <div class="project-detail-body" hidden>
                         <div class="detail-modal-layout has-aside">
                             <div class="detail-modal-main">
-                                <h4 data-i18n="sections.projects.modalOverview">Overview</h4>
-                                <p data-i18n="sections.projects.rdAudioModalOverview">At SEAT Lab I improved and automated earphone impedance measurement workflows using Python and DIGILENT instrumentation, supporting reproducible research data collection.</p>
-                                <div class="detail-modal-meta">
-                                    <p><strong data-i18n="sections.projects.roleLabel">Role:</strong> <span data-i18n="sections.projects.audioRole">Research assistant for measurement automation</span></p>
-                                    <p><strong data-i18n="sections.projects.scopeLabel">Scope:</strong> <span data-i18n="sections.projects.audioScope">Python tooling, DIGILENT integration, standardized test workflow design</span></p>
-                                    <p><strong data-i18n="sections.projects.outcomeLabel">Outcome:</strong> <span data-i18n="sections.projects.audioOutcome">Improved repeatability and reduced manual effort in impedance data collection</span></p>
-                                </div>
-                                <p><a href="https://seat-lab.github.io/" target="_blank" rel="noopener noreferrer" class="modal-action-link"><i class="fas fa-globe"></i> SEAT Lab Website</a></p>
-                                <p><strong data-i18n="sections.projects.rdAudioImprove">Technical Improvements</strong></p>
+                                <p data-i18n="sections.projects.rdAudioModalOverview">Tools I made at the SEAT Lab so that measuring earphone impedance takes less manual work and gives more consistent results.</p>
                                 <ul>
-                                    <li data-i18n="sections.projects.rdAudio1">Developed Python automation scripts and application for data collection</li>
-                                    <li data-i18n="sections.projects.rdAudio2">Integrated DIGILENT instrumentation tools</li>
-                                    <li data-i18n="sections.projects.rdAudio3">Created standardized testing procedures</li>
+                                    <li data-i18n="sections.projects.rdAudio1">Wrote Python scripts and an app to collect the data.</li>
+                                    <li data-i18n="sections.projects.rdAudio2">Connected them to the lab's Digilent instruments.</li>
+                                    <li data-i18n="sections.projects.rdAudio3">Set up standard test procedures, so every measurement is done the same way.</li>
                                 </ul>
-                                <h4>Publications</h4>
-                                <p><a href="https://doi.org/10.1121/10.0043165" target="_blank" rel="noopener noreferrer" class="modal-action-link"><i class="fas fa-file-lines"></i> Speakers as sensors (JASA, 2026)</a></p>
-                                <p><a href="https://doi.org/10.5703/1288284317876" target="_blank" rel="noopener noreferrer" class="modal-action-link"><i class="fas fa-file-alt"></i> Extended Abstract (Purdue GRS, 2025)</a></p>
+                                <h4 data-i18n="sections.projects.papers">Papers</h4>
+                                <p><a href="https://doi.org/10.1121/10.0043165" target="_blank" rel="noopener noreferrer" class="modal-action-link"><i class="fas fa-file-lines"></i> <span data-i18n="sections.projects.paperJasa">Speakers as sensors (JASA, 2026)</span></a></p>
+                                <p><a href="https://doi.org/10.5703/1288284317876" target="_blank" rel="noopener noreferrer" class="modal-action-link"><i class="fas fa-file-alt"></i> <span data-i18n="sections.projects.paperAbstract">Symposium abstract (Purdue, 2025)</span></a></p>
+                                <p><a href="https://seat-lab.github.io/" target="_blank" rel="noopener noreferrer" class="modal-action-link"><i class="fas fa-globe"></i> <span data-i18n="sections.projects.seatLabSite">SEAT Lab website</span></a></p>
                             </div>
                             <div class="detail-modal-aside">
                                 <div class="detail-modal-media">
-                                    <p class="detail-modal-media-caption" data-i18n="sections.projects.galleryEarTitle">Audio Impedance Measurement</p>
-                                    <img src="pictures/Ear_Impedance_1.webp" alt="Audio Impedance Measurement setup" loading="lazy">
+                                    <p class="detail-modal-media-caption" data-i18n="sections.projects.galleryEarTitle">Earphone Impedance Measurement</p>
+                                    <img src="pictures/Ear_Impedance_1.webp" alt="Earphone wired to a Digilent Analog Discovery 2" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -443,16 +408,16 @@
 
                 <!-- Prosthetics Research -->
                 <article class="portfolio-card">
-                    <div class="portfolio-card-image-link" onclick="openProjectModal(this); return false;" aria-label="View Prosthetics Research Platform details">
+                    <div class="portfolio-card-image-link" onclick="openProjectModal(this); return false;" aria-label="View Prosthetic Leg Adapters details">
                         <picture>
                             <source srcset="pictures/Lower_Leg_Prosthetics_1.webp" type="image/webp">
-                            <img src="pictures/Lower_Leg_Prosthetics_1.webp" alt="Prosthetics Research Platform" loading="lazy" data-gallery-key="Prosthetics">
+                            <img src="pictures/Lower_Leg_Prosthetics_1.webp" alt="Shoe mounted on a prosthetic foot" loading="lazy" data-gallery-key="Prosthetics">
                         </picture>
                         <span class="portfolio-badge" data-i18n="sections.projects.badgeResearch">Research Project</span>
                     </div>
                     <div class="portfolio-card-body">
-                        <h3 class="portfolio-card-title" data-i18n="sections.projects.rdProstheticsTitle">Prosthetics Research Platform</h3>
-                        <p class="portfolio-card-desc" data-i18n="sections.projects.rdProstheticsDesc">Design and fabrication of lower leg prosthesis adapter for biomechanics research with healthy subjects, contributing to advancement in below ankle prosthetic device development and testing.</p>
+                        <h3 class="portfolio-card-title" data-i18n="sections.projects.rdProstheticsTitle">Prosthetic Leg Adapters</h3>
+                        <p class="portfolio-card-desc" data-i18n="sections.projects.rdProstheticsDesc">Shoes and boots mounted on prosthetic feet, so people without amputations can take part in biomechanics research.</p>
                         <div class="portfolio-tags">
                             <span class="tech-tag">HIRoLab</span>
                             <span class="tech-tag">Biomechanics</span>
@@ -465,24 +430,17 @@
                     <div class="project-detail-body" hidden>
                         <div class="detail-modal-layout has-aside">
                             <div class="detail-modal-main">
-                                <h4 data-i18n="sections.projects.modalOverview">Overview</h4>
-                                <p data-i18n="sections.projects.rdProstheticsModalOverview">At HIRoLab I contributed to biomechanics research by designing and fabricating lower-leg prosthesis adapters for healthy-subject studies, supporting development of below-ankle prosthetic devices.</p>
-                                <div class="detail-modal-meta">
-                                    <p><strong data-i18n="sections.projects.roleLabel">Role:</strong> <span data-i18n="sections.projects.prostheticsRole">Design and fabrication contributor</span></p>
-                                    <p><strong data-i18n="sections.projects.scopeLabel">Scope:</strong> <span data-i18n="sections.projects.prostheticsScope">CAD design, rapid prototyping, adapter build iterations, test support</span></p>
-                                    <p><strong data-i18n="sections.projects.outcomeLabel">Outcome:</strong> <span data-i18n="sections.projects.prostheticsOutcome">Delivered adapter prototypes that supported biomechanics testing workflows</span></p>
-                                </div>
-                                <p><strong data-i18n="sections.projects.rdProstheticsContrib">Research Contributions</strong></p>
+                                <p data-i18n="sections.projects.rdProstheticsModalOverview">At HIRoLab I designed and made lower-leg prosthesis adapters that healthy subjects can wear. They were used in biomechanics research on below-ankle prosthetic devices.</p>
                                 <ul>
-                                    <li data-i18n="sections.projects.rdProsthetics1">Rapid prototyping of various prosthetic adapter designs</li>
-                                    <li data-i18n="sections.projects.rdProsthetics2">CAD design of prosthetic adapter components</li>
-                                    <li data-i18n="sections.projects.rdProsthetics3">Testing protocol development for human subjects</li>
+                                    <li data-i18n="sections.projects.rdProsthetics1">Prototyped several adapter designs.</li>
+                                    <li data-i18n="sections.projects.rdProsthetics2">Designed the parts in CAD.</li>
+                                    <li data-i18n="sections.projects.rdProsthetics3">Worked on the test procedures for human subjects.</li>
                                 </ul>
                             </div>
                             <div class="detail-modal-aside">
                                 <div class="detail-modal-media">
-                                    <p class="detail-modal-media-caption" data-i18n="sections.projects.galleryProstheticsTitle">Prosthetics Research Platform</p>
-                                    <img src="pictures/Lower_Leg_Prosthetics_2.webp" alt="Prosthetics research lower-leg adapter" loading="lazy">
+                                    <p class="detail-modal-media-caption" data-i18n="sections.projects.galleryProstheticsTitle">Prosthetic Leg Adapter (shoe)</p>
+                                    <img src="pictures/Lower_Leg_Prosthetics_2.webp" alt="Ski boots mounted on prosthetic feet" loading="lazy">
                                 </div>
                             </div>
                         </div>
@@ -496,52 +454,52 @@
     <section id="project-gallery" class="content-section portfolio-media-section">
         <div class="section-container">
             <div class="section-header">
-                <h2 data-i18n="sections.projects.galleryTitle">Project Gallery</h2>
+                <h2 data-i18n="sections.projects.galleryTitle">Photos and Videos</h2>
             </div>
             <div class="portfolio-media-grid">
-                <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/ai_vending_machine.webp','PPE AI Vending Machine',this.querySelector('img')); return false;">
-                    <img src="pictures/ai_vending_machine.webp" alt="PPE AI Vending Machine" loading="lazy" data-gallery-key="Ppe">
-                    <span class="portfolio-media-label" data-i18n="sections.projects.galleryPpeTitle">PPE AI Vending Machine</span>
+                <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/ai_vending_machine.webp','PPE A.I. Vending Machine',this.querySelector('img')); return false;">
+                    <img src="pictures/ai_vending_machine.webp" alt="PPE A.I. Vending Machine" loading="lazy" data-gallery-key="Ppe" data-project-title="PPE A.I. Vending Machine" data-project-description="Checks for safety gear on camera, then dispenses what's missing.">
+                    <span class="portfolio-media-label" data-i18n="sections.projects.galleryPpeTitle">PPE A.I. Vending Machine</span>
                 </a>
                 <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/ai_vending_machine_demo.webp','PPE Detection Demo',this.querySelector('img')); return false;">
-                    <img src="pictures/ai_vending_machine_demo.webp" alt="PPE Detection Demo" loading="lazy" data-gallery-key="Detection">
+                    <img src="pictures/ai_vending_machine_demo.webp" alt="PPE Detection Demo" loading="lazy" data-gallery-key="Detection" data-project-title="PPE Detection Demo" data-project-description="The camera checking someone's hard hat and vest.">
                     <span class="portfolio-media-label" data-i18n="sections.projects.galleryDetectionTitle">PPE Detection Demo</span>
                 </a>
                 <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/442_Car.webp','Autonomous Rally Car',this.querySelector('img')); return false;">
-                    <img src="pictures/442_Car.webp" alt="Autonomous Rally Car" loading="lazy" data-gallery-key="Rally">
+                    <img src="pictures/442_Car.webp" alt="Autonomous Rally Car" loading="lazy" data-gallery-key="Rally" data-project-title="Autonomous Rally Car" data-project-description="The MFET 442 car, with its LIDAR on top.">
                     <span class="portfolio-media-label" data-i18n="sections.projects.galleryRallyTitle">Autonomous Rally Car</span>
                 </a>
                 <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Nuplator_1.webp','Nuplator Robotics Kit',this.querySelector('img')); return false;">
-                    <img src="pictures/Nuplator_1.webp" alt="Nuplator Robotics Kit" loading="lazy" data-gallery-key="Nuplator">
+                    <img src="pictures/Nuplator_1.webp" alt="Nuplator Robotics Kit" loading="lazy" data-gallery-key="Nuplator" data-project-title="Nuplator Robotics Kit" data-project-description="A fully assembled robot arm.">
                     <span class="portfolio-media-label" data-i18n="sections.projects.galleryNuplatorTitle">Nuplator Robotics Kit</span>
                 </a>
                 <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Nuplator_2.webp','End Effector Location',this.querySelector('img')); return false;">
-                    <img src="pictures/Nuplator_2.webp" alt="End Effector Location" loading="lazy" data-gallery-key="EndEffector">
+                    <img src="pictures/Nuplator_2.webp" alt="End Effector Location" loading="lazy" data-gallery-key="EndEffector" data-project-title="End Effector Location" data-project-description="Students design their own end effector for the arm.">
                     <span class="portfolio-media-label" data-i18n="sections.projects.galleryEndEffectorTitle">End Effector Location</span>
                 </a>
                 <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Nuplator_3.webp','Sample End Effector',this.querySelector('img')); return false;">
-                    <img src="pictures/Nuplator_3.webp" alt="Sample End Effector" loading="lazy" data-gallery-key="Sample">
+                    <img src="pictures/Nuplator_3.webp" alt="Sample End Effector" loading="lazy" data-gallery-key="Sample" data-project-title="Sample End Effector" data-project-description="One of the sample end effectors.">
                     <span class="portfolio-media-label" data-i18n="sections.projects.gallerySampleTitle">Sample End Effector</span>
                 </a>
                 <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Wafer_Probe_1.webp','Silicon Wafer Probe Station',this.querySelector('img')); return false;">
-                    <img src="pictures/Wafer_Probe_1.webp" alt="Silicon Wafer Probe Station" loading="lazy" data-gallery-key="Wafer">
+                    <img src="pictures/Wafer_Probe_1.webp" alt="Silicon Wafer Probe Station" loading="lazy" data-gallery-key="Wafer" data-project-title="Silicon Wafer Probe Station" data-project-description="The prototype I put together at PARI.">
                     <span class="portfolio-media-label" data-i18n="sections.projects.galleryWaferTitle">Silicon Wafer Probe Station</span>
                 </a>
                 <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Wafer_Probe_2.webp','Wafer probe station detail',this.querySelector('img')); return false;">
-                    <img src="pictures/Wafer_Probe_2.webp" alt="Wafer probe station detail" loading="lazy" data-gallery-key="Wafer2">
-                    <span class="portfolio-media-label" data-i18n="sections.projects.galleryWafer2Title">Wafer probe station (detail)</span>
+                    <img src="pictures/Wafer_Probe_2.webp" alt="Wafer probe station detail" loading="lazy" data-gallery-key="Wafer2" data-project-title="Silicon Wafer Probe Station (detail)" data-project-description="Another view of the station and its instruments.">
+                    <span class="portfolio-media-label" data-i18n="sections.projects.galleryWafer2Title">Silicon Wafer Probe Station (detail)</span>
                 </a>
-                <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Ear_Impedance_1.webp','Audio Impedance Measurement System',this.querySelector('img')); return false;">
-                    <img src="pictures/Ear_Impedance_1.webp" alt="Audio Impedance Measurement System" loading="lazy" data-gallery-key="Ear">
-                    <span class="portfolio-media-label" data-i18n="sections.projects.galleryEarTitle">Audio Impedance Measurement</span>
+                <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Ear_Impedance_1.webp','Earphone Impedance Measurement',this.querySelector('img')); return false;">
+                    <img src="pictures/Ear_Impedance_1.webp" alt="Earphone Impedance Measurement" loading="lazy" data-gallery-key="Ear" data-project-title="Earphone Impedance Measurement" data-project-description="An earphone wired up to a Digilent Analog Discovery 2.">
+                    <span class="portfolio-media-label" data-i18n="sections.projects.galleryEarTitle">Earphone Impedance Measurement</span>
                 </a>
-                <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Lower_Leg_Prosthetics_1.webp','Prosthetics Research Platform',this.querySelector('img')); return false;">
-                    <img src="pictures/Lower_Leg_Prosthetics_1.webp" alt="Prosthetics Research Platform" loading="lazy" data-gallery-key="Prosthetics">
-                    <span class="portfolio-media-label" data-i18n="sections.projects.galleryProstheticsTitle">Prosthetics Research Platform</span>
+                <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Lower_Leg_Prosthetics_1.webp','Shoe mounted on a prosthetic foot',this.querySelector('img')); return false;">
+                    <img src="pictures/Lower_Leg_Prosthetics_1.webp" alt="Shoe mounted on a prosthetic foot" loading="lazy" data-gallery-key="Prosthetics" data-project-title="Prosthetic Leg Adapter (shoe)" data-project-description="A shoe mounted on a prosthetic foot.">
+                    <span class="portfolio-media-label" data-i18n="sections.projects.galleryProstheticsTitle">Prosthetic Leg Adapter (shoe)</span>
                 </a>
-                <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Lower_Leg_Prosthetics_2.webp','Prosthetics adapter close-up',this.querySelector('img')); return false;">
-                    <img src="pictures/Lower_Leg_Prosthetics_2.webp" alt="Prosthetics adapter close-up" loading="lazy" data-gallery-key="Prosthetics2">
-                    <span class="portfolio-media-label" data-i18n="sections.projects.galleryProsthetics2Title">Prosthetics adapter (close-up)</span>
+                <a href="#" class="portfolio-media-card" onclick="openImageModal('pictures/Lower_Leg_Prosthetics_2.webp','Ski boots mounted on prosthetic feet',this.querySelector('img')); return false;">
+                    <img src="pictures/Lower_Leg_Prosthetics_2.webp" alt="Ski boots mounted on prosthetic feet" loading="lazy" data-gallery-key="Prosthetics2" data-project-title="Prosthetic Leg Adapters (ski boots)" data-project-description="Ski boots mounted on prosthetic feet.">
+                    <span class="portfolio-media-label" data-i18n="sections.projects.galleryProsthetics2Title">Prosthetic Leg Adapters (ski boots)</span>
                 </a>
                 <a href="https://www.youtube.com/watch?v=4C2afGXk0eE" rel="noopener noreferrer" class="portfolio-media-card portfolio-media-video" data-youtube-id="4C2afGXk0eE">
                     <img src="https://img.youtube.com/vi/4C2afGXk0eE/mqdefault.jpg" alt="Rally Car Demo 1" loading="lazy">

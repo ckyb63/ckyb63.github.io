@@ -1,51 +1,42 @@
 /* Projects page-specific styles */
 
-        /* Hero Section */
-        .hero-section {
-            height: 42vh;
-            min-height: 280px;
-            position: relative;
-            display: flex;
-            align-items: center;
-            justify-content: center;
-            overflow: hidden;
-            background: linear-gradient(135deg, #0a0e27 0%, #1e3a8a 100%);
+        /* Page title, left edge lined up with the cards below */
+        .page-header {
+            padding: 7rem 2rem 0;
+            background: var(--background);
         }
 
-        .hero-section::before {
-            content: '';
-            position: absolute;
-            top: 0;
-            left: 0;
-            right: 0;
-            bottom: 0;
-            background: 
-                radial-gradient(circle at 20% 50%, rgba(37, 99, 235, 0.1) 0%, transparent 50%),
-                radial-gradient(circle at 80% 50%, rgba(59, 130, 246, 0.1) 0%, transparent 50%);
-            z-index: 1;
+        .page-header-inner {
+            max-width: 1280px;
+            margin: 0 auto;
         }
 
-        .hero-content {
-            text-align: center;
-            z-index: 10;
-            position: relative;
-        }
-
-        .hero-content h1 {
-            font-size: clamp(2rem, 5vw, 3.5rem);
-            font-weight: 900;
-            margin-bottom: 1rem;
-            color: #ffffff;
+        .page-header h1 {
+            font-size: clamp(2.25rem, 4vw, 3.25rem);
+            font-weight: 700;
             letter-spacing: -0.02em;
+            line-height: 1.1;
         }
 
-        .hero-content p {
-            font-size: clamp(0.9rem, 1.5vw, 1.2rem);
-            color: rgba(255, 255, 255, 0.7);
-            margin-bottom: 2rem;
+        .page-header p {
+            margin-top: 0.5rem;
+            font-size: 1.05rem;
+            color: rgba(255, 255, 255, 0.65);
         }
 
-/* Project Showcase Sections - Card Style like Gallery */
+        @media (max-width: 968px) {
+            .page-header {
+                padding: 6rem 1rem 0.5rem;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .page-header {
+                padding-inline: 0.75rem;
+            }
+        }
+
+        /* Project Showcase Sections - Card Style like Gallery */
         .project-showcase {
             position: relative;
             padding: 4rem 2rem;
@@ -954,26 +945,6 @@
             gap: 0.35rem;
         }
 
-        .project-detail-modal-body .detail-modal-meta {
-            margin: 0.9rem 0 1.2rem;
-            padding: 0.85rem 1rem;
-            background: rgba(255, 255, 255, 0.04);
-            border: 1px solid rgba(255, 255, 255, 0.08);
-            border-radius: 6px;
-        }
-
-        .project-detail-modal-body .detail-modal-meta p {
-            margin: 0.35rem 0;
-            font-size: 0.93rem;
-            line-height: 1.45;
-        }
-
-        .project-detail-modal-body .detail-modal-meta strong {
-            color: rgba(255, 255, 255, 0.92);
-            font-weight: 600;
-            margin-right: 0.2rem;
-        }
-
         @media (max-width: 768px) {
             .project-detail-modal-body .detail-modal-videos {
                 grid-template-columns: 1fr;
@@ -1575,10 +1546,6 @@
                 grid-template-columns: 1fr;
             }
 
-            .hero-content h1 {
-                font-size: 2.5rem;
-            }
-
             .section-header {
                 padding: 4rem 1rem 2rem;
             }
@@ -2014,26 +1981,25 @@
         /* Floating TOC Styles */
         .floating-toc {
             position: fixed;
-            top: 15%;
+            top: calc(50% - 28px);
             left: 0;
             z-index: 100;
         }
 
         .toc-toggle {
-            width: 60px;
-            height: 60px;
+            width: 24px;
+            height: 56px;
             background: var(--glass-bg);
             backdrop-filter: blur(20px);
             color: #60a5fa;
-            border: 2px solid var(--glass-border);
+            border: 1px solid var(--glass-border);
             border-left: none;
-            border-radius: 0 30px 30px 0;
+            border-radius: 0 6px 6px 0;
             cursor: pointer;
             display: flex;
             align-items: center;
             justify-content: center;
-            font-size: 1.2rem;
-            box-shadow: 0 4px 20px rgba(37, 99, 235, 0.3), 0 0 0 1px rgba(37, 99, 235, 0.2);
+            font-size: 0.8rem;
             transition: var(--transition-fast);
             position: relative;
             overflow: hidden;
@@ -2065,8 +2031,8 @@
 
         .toc-panel {
             position: absolute;
-            top: 0;
-            left: 60px;
+            top: 50%;
+            left: 24px;
             width: 320px;
             max-height: calc(100vh - 160px);
             background: var(--glass-bg);
@@ -2075,7 +2041,7 @@
             border-radius: 8px;
             padding: 1.5rem;
             box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(37, 99, 235, 0.1);
-            transform: translateX(-100%);
+            transform: translate(-100%, -50%);
             opacity: 0;
             visibility: hidden;
             transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
@@ -2083,7 +2049,7 @@
         }
 
         .floating-toc.expanded .toc-panel {
-            transform: translateX(0);
+            transform: translate(0, -50%);
             opacity: 1;
             visibility: visible;
         }
@@ -2092,10 +2058,7 @@
             margin-left: 0;
             background: rgba(255, 255, 255, 0.08);
             border-color: rgba(255, 255, 255, 0.18);
-            border-left: 2px solid rgba(255, 255, 255, 0.18);
-            border-radius: 0 30px 30px 0;
             color: rgba(255, 255, 255, 0.85);
-            box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25), 0 0 0 1px rgba(255, 255, 255, 0.06);
         }
 
         .floating-toc.expanded .toc-toggle:hover {
@@ -2364,11 +2327,6 @@
         }
 
         @media (max-width: 520px) {
-            .hero-section {
-                min-height: 200px;
-                height: 36vh;
-            }
-
             .portfolio-media-grid {
                 grid-template-columns: 1fr;
             }
